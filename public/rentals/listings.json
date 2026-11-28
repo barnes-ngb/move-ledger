@@ -1,22 +1,22 @@
 {
-  "edition": "Nov 27, 2026",
+  "edition": "Nov 28, 2026",
   "note": "Clarks Mill toured Nov24, household loved everything with no compromise. Screenshot of Progress application Overview shows Nathan submitted Tue Nov24 but Shelly's co-applicant portion not submitted; property team review starts only after Shelly submits. $2133.98/mo direct application estimate incl ordinary Sunny and Belle; chose intended Dec4/18-month term, verify final saved selection. No approval, security-deposit payment, hold or signed lease proven. Historical ratings preserved. Other tours remain unchanged.",
   "homes": [
     {
       "id": "clarks",
       "name": "2533 Clarks Mill Ln",
       "city": "Fort Worth",
-      "rent": 2133.98,
+      "rent": 1990,
       "rating": 4.9,
       "basis": "Shelly",
       "checkpoint": "2026-11-14",
       "url": "https://www.zillow.com/homedetails/2533-Clarks-Mill-Ln-Fort-Worth-TX-76123/79924493_zpid/",
-      "priceNote": "Nov25 direct Progress cost sheet confirms $2,133.98 MONTHLY incl Sunny $72, Belle $72, Smart Home $19.99 and Utility Service $9.99, excluding utilities and renter insurance. Lease: 18mo, Dec4 2026–May31 2028. Paid application $55; deposit $1,960 due upon approval; $2,043.44 due before move-in (prorated first rent and pet/smart-home charges plus $125 admin); $30 utility setup billed after moving. SECURITY: 24h signature/deposit request received Nov25; lease not yet confirmed signed or deposit paid. Cost sheet's residents list omits intended second adult tenant; confirm actual lease names before signing. Do NOT expose identities or private lease/login links publicly.",
+      "priceNote": "Nov27 Progress confirmed prior application canceled and home returned to inventory. Zillow Nov27 alert advertises $1,990 base, up $30 versus prior $1,960. If prior $144 combined pet rent and $29.98 services persist, hypothetical recurring $2,163.98; not a new quote. Other portals have conflicting prices. Reverify directly.",
       "fit": "Household toured Nov24 and rated house 4.9/5; subsequently paused commitment Nov26. Specific reservations not yet recorded.",
-      "status": "ON HOLD BY FAMILY CHOICE. Nov26 Progress reminder specified 11:10 AM CT Nov26 signature/deposit deadline, now passed; no evidence of executed lease, payment or subsequent cancellation. Reapplication and terms unverified.",
-      "priceBasis": "Approved Nov 25 Progress cost sheet: $1,960 base + $144 ordinary pet rent (Sunny and Belle) + $29.98 required monthly services = $2,133.98/mo before utilities and insurance. 18mo lease proposed Dec 4 2026–May 31 2028. Lease ready, not verified signed.",
+      "status": "ON HOLD BY FAMILY CHOICE. Progress confirmed Nov27 prior application canceled and property returned to inventory; new portal alert $1,990 base. Reapplication only if family chooses; new availability, term and approval unverified.",
+      "priceBasis": "Nov27 Zillow relisting alert $1,990 advertised base; direct Progress new lease quote and term unverified. Previous $2,133.98 recurring quote historical.",
       "petGate": "Large dogs + cats listed; individual approval pending",
-      "priceUpdatedOn": "2026-11-24",
+      "priceUpdatedOn": "2026-11-27",
       "readiness": {
         "dog": {
           "status": "pending",
@@ -28,15 +28,15 @@
         },
         "availability": {
           "status": "pending",
-          "detail": "On hold by family choice. Confirm current listing availability and new application terms before reconsidering."
+          "detail": "Progress confirmed returned to inventory Nov27. Current availability at time of new inquiry not guaranteed."
         },
         "cost": {
           "status": "pending",
-          "detail": "Nov25 cost sheet: $2,133.98/mo including both ordinary pets and $29.98 fixed charges. Deposit $1,960; before-move-in charge $2,043.44; $30 after move-in. Paid application $55. Insurance/utilities additional. Final lease and payment still pending."
+          "detail": "Nov27 Progress confirmed prior application canceled and home returned to inventory. Zillow Nov27 alert advertises $1,990 base, up $30 versus prior $1,960. If prior $144 combined pet rent and $29.98 services persist, hypothetical recurring $2,163.98; not a new quote. Other portals have conflicting prices. Reverify directly."
         },
         "lease": {
           "status": "pending",
-          "detail": "Prior 18-month offer only; family chose not to proceed now. Reapplication may be needed."
+          "detail": "Prior offer canceled; reapplication, new start, lease term and conditions unverified."
         },
         "photos": {
           "status": "yes",
@@ -60,8 +60,8 @@
         "Verify required renters-insurance coverage and whether personal policy avoids $14.95 exemption fee"
       ],
       "checksUpdatedOn": "2026-11-25",
-      "allInEstimate": 2133.98,
-      "allInBasis": "Direct Progress application estimate at step 8, Nov24, 2026: rent $1960; two pets $72 each; required Smart Home $19.99 and utility service $9.99; excludes metered utilities/insurance; $30 one-time utility setup appears separately.",
+      "allInEstimate": 2163.98,
+      "allInBasis": "Hypothetical $1,990 newly advertised base plus historical $144 ordinary two-pet rent and $29.98 required services. No new quote or term.",
       "contactUpdate": "Nov11 Zillow price-cut $45 ($2220→$2175 TOTAL before pets) via email; this is NOT manager-confirmed 12-month quote. Nov8 Progress explained 12-day possession window, optional 7-day $250 extension. Gmail price alert 1a1cb4d2abe8eea7. | Nov18/19 TOUR STATUS: CONFIRMED Progress/Rently self-guided tour Tue Nov24 2026 6:00–7:00 PM CST; manager email confirms 6pm start, Rently screenshot confirms 6–7pm window. Calendar event created for Nathan with Shelly invited (needs acceptance). No lease/pet approval implied. | Nov19: Shelly ACCEPTED Nathan calendar invitation 12:39 AM CST; both participants now have event on calendars (event link recorded). Zillow morning follow-up shows $2,120 advertised mandatory-fee-inclusive TOTAL before pet charges, manager email $2,090 BASE + applicable fees; old board $2,235 obsolete. Nov20 user screenshot: Progress automated SMS invited reply Y for assistance. User replied Y; this is not a second appointment and does NOT change confirmed Nov24 6–7PM Rently tour. Nov23 Zillow price alert: https://mail.google.com/mail/u/0/#all/1a209131569de82d; Nov24 confirmed self-tour unchanged. | Nov24 Progress Overview screenshot: Nathan submitted Nov24, Shelly not yet submitted; property team review pending. No approval/lease claimed. | Progress Chloe email Nov24 evening acknowledges Nathan's application/payment and says all applicants must complete their applications and payments by Fri Nov27 7:29 PM CST. Complete-application email to follow; screening/approval, hold and lease NOT confirmed. | NOV25 direct Progress application-approved email and RentCafe lease-ready notification received. Cost sheet PDF confirms 18mo/Dec4, $2133.98 recurring, $1960 deposit, $2043.44 before move in, $30 after. Need verify omitted intended second adult on actual lease; no signing/payment evidence.",
       "priceAlertUrl": "https://mail.google.com/mail/u/?authuser=nathan.xb9753%40gmail.com#all/1a1cb4d2abe8eea7",
       "ratingUpdatedOn": "2026-11-25",
@@ -99,13 +99,12 @@
         "securityDeposit": "not visible in screenshot"
       },
       "applicationStatus": {
-        "state": "on-hold-by-family-choice",
-        "observedOn": "2026-11-26",
-        "approval": "Approved Nov25; validity now unverified",
-        "lease": "Not verified executed; family decided not to proceed now",
-        "payment": "Deposit not verified",
-        "review": "Historical signature/deposit deadline passed; no subsequent disposition verified. Family on hold.",
-        "deadlineHistorical": "2026-11-26T11:10:00-06:00"
+        "state": "canceled-returned-to-inventory",
+        "observedOn": "2026-11-27",
+        "approval": "Prior Nov25 approval superseded by Nov27 cancellation",
+        "lease": "No executed lease verified",
+        "payment": "Deposit/refund unverified",
+        "review": "Family chose to pause; potential reapplication if wanted. Generic cancellation email does not establish specific reason."
       },
       "hoaReview": {
         "reviewedOn": "2026-11-24",
@@ -1506,6 +1505,12 @@
   ],
   "updates": [
     {
+      "date": "Nov 28",
+      "tag": "LEASING CHANGES",
+      "title": "Clarks returned to inventory; Wisteria pet restriction",
+      "detail": "Progress Nov27 confirmed previous application canceled and home returned to inventory. Zillow advertises $1,990 base; new fee-inclusive lease quote unverified. Family choice remains on hold. Wisteria Trulia specifies small dogs and cats; not established for large dog. Two preliminary discovery leads added without ratings."
+    },
+    {
       "date": "Nov 27",
       "tag": "LEASING CHANGES",
       "title": "Tide Lane proposed 5 PM; Northview $35 lower",
@@ -2266,7 +2271,7 @@
     }
   ],
   "frontRunners": {
-    "asOf": "November 26, 2026 · search reopened",
+    "asOf": "November 28, 2026 · Clarks returned to inventory",
     "order": [
       "clarks",
       "hiddenlake"
@@ -2275,13 +2280,13 @@
     "rankingBasis": "These are the household's two explicit front-runners, not an automated score-based recommendation. Preserve Shelly's numeric scores independently.",
     "highlights": {
       "clarks": {
-        "eyebrow": "On hold · family decision",
-        "timing": "Previous 18-month offer, not a current commitment",
-        "status": "ON HOLD BY FAMILY CHOICE. Nov26 Progress reminder specified 11:10 AM CT Nov26 signature/deposit deadline, now passed; no evidence of executed lease, payment or subsequent cancellation. Reapplication and terms unverified.",
+        "eyebrow": "On hold · returned to inventory",
+        "timing": "Prior application canceled Nov27; new lease quote and dates unknown",
+        "status": "ON HOLD BY FAMILY CHOICE. Progress confirmed Nov27 prior application canceled and property returned to inventory; new portal alert $1,990 base. Reapplication only if family chooses; new availability, term and approval unverified.",
         "rooms": "4 bedrooms · 2 baths · 1,758 sq ft · one story",
         "fit": "Household toured Nov24 and rated house 4.9/5; subsequently paused commitment Nov26. Specific reservations not yet recorded.",
-        "priceNote": "Historical Nov25 cost sheet: $2,133.98 recurring including both pets; not guaranteed on reapplication.",
-        "upfront": "Previous quote: $1,960 deposit and $2,043.44 initial payment; no further payment verified.",
+        "priceNote": "Nov27 Progress confirmed prior application canceled and home returned to inventory. Zillow Nov27 alert advertises $1,990 base, up $30 versus prior $1,960. If prior $144 combined pet rent and $29.98 services persist, hypothetical recurring $2,163.98; not a new quote. Other portals have conflicting prices. Reverify directly.",
+        "upfront": "Prior deposit $1,960 and move-in $2,043.44 are historical only; new amounts and any refund unverified.",
         "appliances": "Earlier manager materials indicate refrigerator included; washer and dryer not supplied. Reconfirm in executed lease.",
         "pet": "Cost sheet explicitly prices Sunny and Belle at $72/month each. Confirm ordinary-pet addenda and HOA acceptance before signing.",
         "unknown": "Verify all intended adult leaseholders. Cost sheet residents line lists only one adult—actual lease may differ. Confirm 18-month exit terms, insurance, PODS driveway permissions, and pet/HOA riders.",
@@ -2344,9 +2349,9 @@
       "routes": "US Census address-matched OSRM one-time baseline as of Nov14; NOT a live-traffic forecast."
     },
     "decisionSignal": {
-      "title": "Search reopened",
-      "detail": "Family chose not to proceed with Clarks Mill at this time. Keep both previous finalists as benchmarks rather than default choices. Hidden Lake yard is as-is and pet screening remains conditional.",
-      "sourceDate": "Family decision November 26, 2026",
+      "title": "Search remains open",
+      "detail": "Prior Clarks application canceled and home returned to inventory Nov27; new $1,990 portal base. Family remains on hold. Hidden Lake remains conditional, yard as-is.",
+      "sourceDate": "Nov27 Progress and listing alert",
       "status": "search-reopened"
     },
     "neighborhoodComparison": {
@@ -2428,7 +2433,7 @@
     "interpretation": "Both areas have reported incidents. It would be misleading to call Hidden Lake safer because it feels wooded, or Clarks Mill unsafe from mapped counts alone; need common datasets and rates before comparing risk."
   },
   "searchSweep": {
-    "asOf": "2026-11-27",
+    "asOf": "2026-11-28",
     "scope": "Fresh discovery: Benbrook, Cedar Hill, Glenn Heights, Midlothian, Alvarado",
     "criteria": "Detached family house, four bedrooms or three plus genuine separate office; dog and cat both must be acceptable under ordinary property rules, full fenced yard/grass, preferred $2,400/month total with ordinary pets; distances to Irving job and Alvarado grandparents matter",
     "ranking": "Unrated listing leads, not photo-confirmed matches. No automatic promotion.",
@@ -2525,10 +2530,35 @@
         "baths": 2,
         "sqft": 1651,
         "description": "1975 single-story per property record; updated interiors and fenced yard advertised, near Vandergriff Park per prior listing. Current room-by-room photos, grass and tub not verified.",
-        "petGate": "Dogs and cats advertised; large dog size and fees unknown.",
+        "petGate": "Trulia specifies cats and small dogs; large dog not established. Do not advance absent clarification.",
         "status": "Nov16 listing history; first discovered Nov27. Advertised available Nov17; current manager confirmation missing.",
-        "recommendation": "Unrated discovery lead; review authentic gallery before promoting; $350 monthly headroom for fees.",
+        "recommendation": "Watch only; ordinary large-dog acceptance unresolved/restrictive.",
         "listingUrl": "https://www.realtor.com/rentals/details/2612-Wisteria-Ct_Arlington_TX_76014_M70029-50159"
+      },
+      {
+        "address": "4901 Parkview Hills Ln, Fort Worth TX 76179",
+        "monthlyBase": 2100,
+        "bedrooms": 4,
+        "baths": 2,
+        "sqft": 1925,
+        "description": "MLS #21437223 active on broker feed, 0.24-acre corner lot; open kitchen and updated counters advertised. Earlier sales description reports 3 bedrooms plus bonus area, so actual fourth-bedroom/office configuration needs verification. One garage space listed.",
+        "petGate": "Case-by-case; general manager fee schedule not property approval.",
+        "status": "Advertised available Nov16; newly discovered Nov28, listing date unverified.",
+        "recommendation": "Review current rental gallery for layout, hard flooring, fence and actual grass. All-in unknown; no rating or measured routes.",
+        "listingUrl": "https://www.rdeskwebsite.com/rentals/4901-Parkview-Hills-Lane-Fort-Worth-TX-76179-442213408"
+      },
+      {
+        "address": "10249 Tullamore Ridge Rd, Crowley TX 76036",
+        "monthlyBase": 2045,
+        "recurringExtraKnown": 184.9,
+        "bedrooms": 4,
+        "baths": 2,
+        "sqft": 1784,
+        "description": "Single-story, LVP, open kitchen island and fenced yard advertised; manager discloses representative photos, not exact home. 24-month quote.",
+        "petGate": "Up to three pets under general policy; breed restrictions, individual acceptance and fees unverified.",
+        "status": "Manager advertises Dec2/3 availability across pages; actual cutoff unknown.",
+        "recommendation": "Watch only: 24-month term, compulsory washer/dryer package despite owned appliances, and actual property photos needed.",
+        "listingUrl": "https://www.invitationhomes.com/houses-for-rent/10249-tullamore-ridge-rd-76036-120243"
       }
     ],
     "exclusions": [

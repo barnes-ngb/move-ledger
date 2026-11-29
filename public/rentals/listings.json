@@ -1,5 +1,5 @@
 {
-  "edition": "Nov 28, 2026",
+  "edition": "Nov 29, 2026",
   "note": "Clarks Mill toured Nov24, household loved everything with no compromise. Screenshot of Progress application Overview shows Nathan submitted Tue Nov24 but Shelly's co-applicant portion not submitted; property team review starts only after Shelly submits. $2133.98/mo direct application estimate incl ordinary Sunny and Belle; chose intended Dec4/18-month term, verify final saved selection. No approval, security-deposit payment, hold or signed lease proven. Historical ratings preserved. Other tours remain unchanged.",
   "homes": [
     {
@@ -11,12 +11,12 @@
       "basis": "Shelly",
       "checkpoint": "2026-11-14",
       "url": "https://www.zillow.com/homedetails/2533-Clarks-Mill-Ln-Fort-Worth-TX-76123/79924493_zpid/",
-      "priceNote": "Nov27 Progress confirmed prior application canceled and home returned to inventory. Zillow Nov27 alert advertises $1,990 base, up $30 versus prior $1,960. If prior $144 combined pet rent and $29.98 services persist, hypothetical recurring $2,163.98; not a new quote. Other portals have conflicting prices. Reverify directly.",
+      "priceNote": "Nov29 Rently price alert: $1,979.99 to $1,969.99 labeled total monthly price; components, term and pet coverage unspecified. Nov27 Zillow $1,990 advertised base is a separate historical observation, not comparable to Rently total. Previous full recurring quote expired; no new lease quote.",
       "fit": "Household toured Nov24 and rated house 4.9/5; subsequently paused commitment Nov26. Specific reservations not yet recorded.",
       "status": "ON HOLD BY FAMILY CHOICE. Progress confirmed Nov27 prior application canceled and property returned to inventory; new portal alert $1,990 base. Reapplication only if family chooses; new availability, term and approval unverified.",
-      "priceBasis": "Nov27 Zillow relisting alert $1,990 advertised base; direct Progress new lease quote and term unverified. Previous $2,133.98 recurring quote historical.",
+      "priceBasis": "Nov29 Rently price alert: $1,979.99 to $1,969.99 labeled total monthly price; components, term and pet coverage unspecified. Nov27 Zillow $1,990 advertised base is a separate historical observation, not comparable to Rently total. Previous full recurring quote expired; no new lease quote.",
       "petGate": "Large dogs + cats listed; individual approval pending",
-      "priceUpdatedOn": "2026-11-27",
+      "priceUpdatedOn": "2026-11-29",
       "readiness": {
         "dog": {
           "status": "pending",
@@ -32,7 +32,7 @@
         },
         "cost": {
           "status": "pending",
-          "detail": "Nov27 Progress confirmed prior application canceled and home returned to inventory. Zillow Nov27 alert advertises $1,990 base, up $30 versus prior $1,960. If prior $144 combined pet rent and $29.98 services persist, hypothetical recurring $2,163.98; not a new quote. Other portals have conflicting prices. Reverify directly."
+          "detail": "Nov29 Rently price alert: $1,979.99 to $1,969.99 labeled total monthly price; components, term and pet coverage unspecified. Nov27 Zillow $1,990 advertised base is a separate historical observation, not comparable to Rently total. Previous full recurring quote expired; no new lease quote."
         },
         "lease": {
           "status": "pending",
@@ -61,7 +61,7 @@
       ],
       "checksUpdatedOn": "2026-11-25",
       "allInEstimate": 2163.98,
-      "allInBasis": "Hypothetical $1,990 newly advertised base plus historical $144 ordinary two-pet rent and $29.98 required services. No new quote or term.",
+      "allInBasis": "Prior hypothetical $2,163.98 is based on Nov27 portal base and historical fees only; not current verified. Latest Rently total $1,969.99 has unknown coverage.",
       "contactUpdate": "Nov11 Zillow price-cut $45 ($2220→$2175 TOTAL before pets) via email; this is NOT manager-confirmed 12-month quote. Nov8 Progress explained 12-day possession window, optional 7-day $250 extension. Gmail price alert 1a1cb4d2abe8eea7. | Nov18/19 TOUR STATUS: CONFIRMED Progress/Rently self-guided tour Tue Nov24 2026 6:00–7:00 PM CST; manager email confirms 6pm start, Rently screenshot confirms 6–7pm window. Calendar event created for Nathan with Shelly invited (needs acceptance). No lease/pet approval implied. | Nov19: Shelly ACCEPTED Nathan calendar invitation 12:39 AM CST; both participants now have event on calendars (event link recorded). Zillow morning follow-up shows $2,120 advertised mandatory-fee-inclusive TOTAL before pet charges, manager email $2,090 BASE + applicable fees; old board $2,235 obsolete. Nov20 user screenshot: Progress automated SMS invited reply Y for assistance. User replied Y; this is not a second appointment and does NOT change confirmed Nov24 6–7PM Rently tour. Nov23 Zillow price alert: https://mail.google.com/mail/u/0/#all/1a209131569de82d; Nov24 confirmed self-tour unchanged. | Nov24 Progress Overview screenshot: Nathan submitted Nov24, Shelly not yet submitted; property team review pending. No approval/lease claimed. | Progress Chloe email Nov24 evening acknowledges Nathan's application/payment and says all applicants must complete their applications and payments by Fri Nov27 7:29 PM CST. Complete-application email to follow; screening/approval, hold and lease NOT confirmed. | NOV25 direct Progress application-approved email and RentCafe lease-ready notification received. Cost sheet PDF confirms 18mo/Dec4, $2133.98 recurring, $1960 deposit, $2043.44 before move in, $30 after. Need verify omitted intended second adult on actual lease; no signing/payment evidence.",
       "priceAlertUrl": "https://mail.google.com/mail/u/?authuser=nathan.xb9753%40gmail.com#all/1a1cb4d2abe8eea7",
       "ratingUpdatedOn": "2026-11-25",
@@ -125,6 +125,13 @@
         "rearPrivacy": "Unlike Hidden Lake, no firsthand claim of an unobstructed rear view",
         "park": "Family remembers a park relatively close to Clarks Mill; exact park, walkability, and safe route to verify",
         "shopping": "Road-network driving baseline to Old Town Burleson ~13 minutes / 6.8 miles, Gateway Station ~11 min / 5.8 mi, Burleson Town Center ~11 min / 6.2 mi (no traffic)."
+      },
+      "latestPriceAlert": {
+        "date": "2026-11-29",
+        "source": "Rently",
+        "previous": 1979.99,
+        "current": 1969.99,
+        "kind": "advertised total monthly price, fee coverage unknown"
       }
     },
     {
@@ -1104,10 +1111,10 @@
       "trackedOn": "2026-11-13",
       "ratingUpdatedOn": "2026-11-25",
       "url": "https://www.zumper.com/address/1121-hidden-lk-dr-burleson-tx-76028-usa",
-      "priceBasis": "Nov16 direct human agent Chelsea Holguin confirms $2,275 advertised base + $1,000 off first FULL month. Lease term / Dec move-in cutoff not confirmed.",
+      "priceBasis": "Nov16 direct human agent Chelsea Holguin confirms $2,275 advertised base + $1,000 off first FULL month. Lease term / Dec move-in cutoff not confirmed. Nov29 MLS-linked HAR listing still active at $2,275, advertises $1,000 first-full-month credit and 1–3 year lease range; exact household term/start and promotion eligibility unconfirmed.",
       "petGate": "Nov25 CHELSEA DIRECT POLICY: Chelsea cannot preapprove either pet for Sunny adult large Golden Retriever or Belle cat. EACH must pass separate property pet application. Published fee per pet $25 verification, $250 nonrefundable once, $25/mo. Not an explicit dog/cat prohibition, but pet acceptance is NOT assured.",
       "petBlocked": false,
-      "priceNote": "Nov25 Chelsea reaffirmed $2,275 base and pet charges EACH: $25 screening/verification during application, $250 nonrefundable one-time upon approval, $25/mo recurring. IF both ordinary pets pass screening and no additional mandatory packages, conditional recurring total is $2,325. Preapproval NOT possible. Earlier Nov16 $1,000 first-full-month credit remains from that email but NOT reconfirmed Nov25. Nov16 $50 application per adult, $150 admin, refundable security deposit at least one month's rent ($2,275) subject to screening, prorated rent/utility charges; no landlord-provided fridge, washer or dryer; household already owns washer/dryer, so only refrigerator purchase budget $600–$1,000. Dec start, lease duration, additional required charges unconfirmed. Owner will not improve yard.",
+      "priceNote": "Nov25 Chelsea reaffirmed $2,275 base and pet charges EACH: $25 screening/verification during application, $250 nonrefundable one-time upon approval, $25/mo recurring. IF both ordinary pets pass screening and no additional mandatory packages, conditional recurring total is $2,325. Preapproval NOT possible. Earlier Nov16 $1,000 first-full-month credit remains from that email but NOT reconfirmed Nov25. Nov16 $50 application per adult, $150 admin, refundable security deposit at least one month's rent ($2,275) subject to screening, prorated rent/utility charges; no landlord-provided fridge, washer or dryer; household already owns washer/dryer, so only refrigerator purchase budget $600–$1,000. Dec start, lease duration, additional required charges unconfirmed. Owner will not improve yard. Nov29 HAR MLS-linked ad continues to advertise credit and 1–3 year lease range; not a signed or individually confirmed offer.",
       "fit": "User-confirmed Nov25 4.9/5. House was personally toured and liked; separate dedicated office in addition to 3 bedrooms verified. Backyard photos show extensive bare/shaded dirt, patchy grass and fencing/gates. Nov25 Chelsea says backyard leased AS-IS and owner will not provide lawn improvements. Cannot assume owner will authorize tenant changes or rent credit; drainage and pet-safe latches still unverified. Landlord supplies no fridge/washer/dryer; household has washer/dryer, only needs refrigerator.",
       "status": "Nov25 CHELSEA DIRECT REPLY: LANDLORD WILL NOT IMPROVE THE BACKYARD; bare/patchy yard delivered AS-IS. No offer of landscaping work. Both ordinary pets require individual screening—Chelsea explicitly CANNOT give advance approval. Per-pet fees $25 verification, $250 nonrefundable, $25/mo; she reconfirmed $2,275 base. No written permission for tenant work/credit, lease term/Dec start, or updated discount confirmation. Family has toured and liked home; separate office verified; user rating 4.9/5. No application submitted for this property.",
       "readiness": {
@@ -1129,7 +1136,7 @@
         },
         "lease": {
           "status": "pending",
-          "detail": "Nov25 Chelsea did NOT answer offered lease length, December start date, or precise move-in cost. Earlier discount exists in prior written email, not reconfirmed."
+          "detail": "Nov29 MLS-linked HAR ad lists 1–3 years and $1,000 first full month credit; actual term, cutoff and eligibility not individually confirmed."
         },
         "photos": {
           "status": "yes",
@@ -1504,6 +1511,12 @@
     }
   ],
   "updates": [
+    {
+      "date": "Nov 29",
+      "tag": "PRICE AND TERMS",
+      "title": "Clarks Rently alert; Hidden Lake concession still advertised",
+      "detail": "Rently $1,979.99 to $1,969.99 labeled total monthly price, components/lease term unknown; do not substitute as base. Hidden Lake MLS-linked HAR ad active $2,275, $1,000 first full month credit, 1–3 years advertised; no individual approval or December cutoff. Added two unrated discovery leads; Elmridge actual gallery sampled, tub unverified."
+    },
     {
       "date": "Nov 28",
       "tag": "LEASING CHANGES",
@@ -2285,7 +2298,7 @@
         "status": "ON HOLD BY FAMILY CHOICE. Progress confirmed Nov27 prior application canceled and property returned to inventory; new portal alert $1,990 base. Reapplication only if family chooses; new availability, term and approval unverified.",
         "rooms": "4 bedrooms · 2 baths · 1,758 sq ft · one story",
         "fit": "Household toured Nov24 and rated house 4.9/5; subsequently paused commitment Nov26. Specific reservations not yet recorded.",
-        "priceNote": "Nov27 Progress confirmed prior application canceled and home returned to inventory. Zillow Nov27 alert advertises $1,990 base, up $30 versus prior $1,960. If prior $144 combined pet rent and $29.98 services persist, hypothetical recurring $2,163.98; not a new quote. Other portals have conflicting prices. Reverify directly.",
+        "priceNote": "Nov29 Rently price alert: $1,979.99 to $1,969.99 labeled total monthly price; components, term and pet coverage unspecified. Nov27 Zillow $1,990 advertised base is a separate historical observation, not comparable to Rently total. Previous full recurring quote expired; no new lease quote.",
         "upfront": "Prior deposit $1,960 and move-in $2,043.44 are historical only; new amounts and any refund unverified.",
         "appliances": "Earlier manager materials indicate refrigerator included; washer and dryer not supplied. Reconfirm in executed lease.",
         "pet": "Cost sheet explicitly prices Sunny and Belle at $72/month each. Confirm ordinary-pet addenda and HOA acceptance before signing.",
@@ -2294,11 +2307,11 @@
       },
       "hiddenlake": {
         "eyebrow": "Toured · yard as-is / pets pending",
-        "timing": "Toured Wed Nov25. Offered lease start/term for December still unconfirmed; $1,000 first-full-month credit previously confirmed.",
+        "timing": "MLS-linked ad Nov29 shows 1–3 year lease range and $1,000 first full month credit; actual December start/term and promotion eligibility unconfirmed.",
         "status": "Chelsea Nov25 confirms backyard will be leased AS-IS; owner refuses further landscaping or lawn care. Pet approval cannot be provided before EACH pet application; no guaranteed acceptance for large dog + cat. Base rent $2,275 confirmed. Family liked tour and confirmed office; no application or lease for Hidden Lake.",
         "rooms": "3 bedrooms + dedicated office · 2 bathrooms · ~2,044 sq ft · one story. Office confirmed during Nov25 viewing.",
         "fit": "Household toured and liked Hidden Lake. Separate dedicated office confirmed; both front runners now 4.9/5. Significant shaded bare dirt area in fenced yard will not be improved by landlord. Fence latch/drainage and dog usability remain your decision.",
-        "priceNote": "Confirmed $2,275 base + conditional $50 for both pets = $2,325/mo before utilities and any unknown fees. Typical modeled utilities $412.16, internet $60 and insurance $25 allowances = $2,822.16 monthly planning total; gas, lawn and undisclosed charges excluded.",
+        "priceNote": "Nov25 Chelsea reaffirmed $2,275 base and pet charges EACH: $25 screening/verification during application, $250 nonrefundable one-time upon approval, $25/mo recurring. IF both ordinary pets pass screening and no additional mandatory packages, conditional recurring total is $2,325. Preapproval NOT possible. Earlier Nov16 $1,000 first-full-month credit remains from that email but NOT reconfirmed Nov25. Nov16 $50 application per adult, $150 admin, refundable security deposit at least one month's rent ($2,275) subject to screening, prorated rent/utility charges; no landlord-provided fridge, washer or dryer; household already owns washer/dryer, so only refrigerator purchase budget $600–$1,000. Dec start, lease duration, additional required charges unconfirmed. Owner will not improve yard. Nov29 HAR MLS-linked ad continues to advertise credit and 1–3 year lease range; not a signed or individually confirmed offer.",
         "upfront": "Minimum $3,075 before rent ($2,275 refundable deposit + $800 nonrefundable application, admin and pet fees); $1,325 first full month if both pets approved and prior $1,000 concession honored. With refrigerator $600–$1,000, plan $5,000–$5,400 initial cash, or $6,000–$6,400 without concession. Prorate, delivery and installation additional.",
         "appliances": "Landlord provides none of refrigerator, washer, dryer. Household already owns washer and dryer; only refrigerator purchase needed ($600–$1,000 planning allowance), plus any delivery/installation.",
         "pet": "Chelsea cannot preapprove either pet: each requires an individual pet application. Per pet $25 verification during application, $250 NONREFUNDABLE once approved and $25 monthly if approved; combined monthly $50 only IF both pass.",
@@ -2349,9 +2362,9 @@
       "routes": "US Census address-matched OSRM one-time baseline as of Nov14; NOT a live-traffic forecast."
     },
     "decisionSignal": {
-      "title": "Search remains open",
-      "detail": "Prior Clarks application canceled and home returned to inventory Nov27; new $1,990 portal base. Family remains on hold. Hidden Lake remains conditional, yard as-is.",
-      "sourceDate": "Nov27 Progress and listing alert",
+      "title": "Search remains open; Clarks price alert",
+      "detail": "Nov29 Rently reports a $10 advertised total-price reduction, fee coverage and term unknown. Prior application canceled Nov27; family on hold. Hidden Lake MLS-linked ad still advertises $1,000 concession and 1–3 year terms, not an individual quote.",
+      "sourceDate": "Nov29 public listing and price alert",
       "status": "search-reopened"
     },
     "neighborhoodComparison": {
@@ -2433,7 +2446,7 @@
     "interpretation": "Both areas have reported incidents. It would be misleading to call Hidden Lake safer because it feels wooded, or Clarks Mill unsafe from mapped counts alone; need common datasets and rates before comparing risk."
   },
   "searchSweep": {
-    "asOf": "2026-11-28",
+    "asOf": "2026-11-29",
     "scope": "Fresh discovery: Benbrook, Cedar Hill, Glenn Heights, Midlothian, Alvarado",
     "criteria": "Detached family house, four bedrooms or three plus genuine separate office; dog and cat both must be acceptable under ordinary property rules, full fenced yard/grass, preferred $2,400/month total with ordinary pets; distances to Irving job and Alvarado grandparents matter",
     "ranking": "Unrated listing leads, not photo-confirmed matches. No automatic promotion.",
@@ -2559,6 +2572,30 @@
         "status": "Manager advertises Dec2/3 availability across pages; actual cutoff unknown.",
         "recommendation": "Watch only: 24-month term, compulsory washer/dryer package despite owned appliances, and actual property photos needed.",
         "listingUrl": "https://www.invitationhomes.com/houses-for-rent/10249-tullamore-ridge-rd-76036-120243"
+      },
+      {
+        "address": "2006 Elmridge Dr, Arlington TX 76012",
+        "monthlyBase": 2200,
+        "bedrooms": 4,
+        "baths": 2,
+        "sqft": 1675,
+        "description": "Exact rental-gallery images reviewed: cool light gray walls, plank floors in sampled living/kitchen/bedrooms, kitchen peninsula and partial living-room sightline, grassy fenced yard with mature trees, single vanity and shower shown; tub not confirmed. Listing one story, 2-car garage, refrigerator included.",
+        "petGate": "MLS pets: call; cat and large dog unverified; no fees known.",
+        "status": "MLS #21435453 listed Nov13, active as advertised; new to tracker Nov29; 1 year plus lease advertised, $2,200 deposit.",
+        "recommendation": "Unrated; smaller kitchen and no confirmed bathtub make it a secondary photo review, not green-zone promotion.",
+        "listingUrl": "https://www.realtor.com/rentals/details/2006-Elmridge-Dr_Arlington_TX_76012_M83243-82811"
+      },
+      {
+        "address": "5516 Helmick Ave, Fort Worth TX 76107",
+        "monthlyBase": 2200,
+        "bedrooms": 4,
+        "baths": 2,
+        "sqft": 1780,
+        "description": "Listing describes 2024 farmhouse, LVP throughout, large island, dual vanity and primary shower; 24-month $2,200 vs 12-month $2,400. Current rental photos not independently confirmed.",
+        "petGate": "Cats and dogs advertised, older syndication says large dogs allowed; individual approval, limits and charges unverified.",
+        "status": "Older rental inventory; Nov9 reduction advertised; current quote not verified directly.",
+        "recommendation": "Watch only; 24-month commitment and 12-month cost are significant compromises; tub and grass unverified.",
+        "listingUrl": "https://www.redfin.com/TX/Fort-Worth/5516-Helmick-Ave-76107/home/31476979"
       }
     ],
     "exclusions": [

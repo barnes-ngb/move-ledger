@@ -15,7 +15,7 @@ Non-negotiable constraints: nothing about the household's days is committed to t
 
 ## Decision
 
-Add a `plan` subcollection under the move, one document per day or standing list, readable and writable by members only, and a `Plan` screen under the move overview that opens on today. The plan is written elsewhere and pasted in. A mark is a single-field update on the entry, not a rewrite of it.
+Add a `plan` subcollection under the move, one document per day or standing list, readable and writable by members only, and a `Plan` screen under the move overview that opens on today. The plan is written elsewhere and pasted in. A mark is a single-field update on the entry, not a rewrite of it, and so are the low-energy switch and adding or removing one task. Only a paste writes an entry whole.
 
 ## Alternatives considered
 

@@ -372,7 +372,7 @@ interface PlanTask {
 }
 ```
 
-A mark is written as a single-field update on `done.<taskId>`, and removed with a field delete, so two phones marking different lines of one day both land. The low-energy switch is written the same way. Adding or removing a task and the paste-import write entries whole. Every write logs a `plan_changed` activity event in the same batch, with `payload.change` one of `imported`, `task_checked`, `task_unchecked`, `task_added`, `task_removed`, `low_day_on`, `low_day_off`.
+A mark is written as a single-field update on `done.<taskId>`, and removed with a field delete, so two phones marking different lines of one day both land. The low-energy switch is written the same way. Adding a task is an `arrayUnion` on `tasks` and removing one is an `arrayRemove` with a field delete of its mark, for the same reason. Only the paste-import writes entries whole. Every write logs a `plan_changed` activity event in the same batch, with `payload.change` one of `imported`, `task_checked`, `task_unchecked`, `task_added`, `task_removed`, `low_day_on`, `low_day_off`.
 
 A full day shows `must` and `more`. A low-energy day shows `low` and any task with a `time`. Pasting an entry that is already stored replaces it and keeps the marks of tasks whose ids survive.
 

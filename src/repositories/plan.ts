@@ -1,6 +1,6 @@
-import { deleteField, doc, writeBatch } from "firebase/firestore";
+import { arrayRemove, arrayUnion, deleteField, doc, writeBatch } from "firebase/firestore";
 import { planWithoutUndefined, type PlanChange } from "../domain/plan";
-import { activityEventSchema, planEntrySchema, planMarkSchema, type PlanEntry } from "../domain/schemas";
+import { activityEventSchema, planEntrySchema, planMarkSchema, planTaskSchema, type PlanEntry, type PlanTask } from "../domain/schemas";
 import { db } from "../lib/firebase";
 import { moveScoped, newId, nowIso, subscribeValidated, type PendingWrite } from "./shared";
 
@@ -82,6 +82,43 @@ export function setLowDay(entry: Pick<PlanEntry, "id" | "moveId" | "title">, low
   const batch = writeBatch(db);
   batch.update(doc(plan(entry.moveId), entry.id), { lowDay: low, updatedAt: now, updatedBy: uid });
   const logged = event(entry.moveId, uid, now, { change: low ? "low_day_on" : "low_day_off", entryId: entry.id, title: entry.title });
+  batch.set(doc(activity(entry.moveId), logged.id), logged);
+  return batch.commit();
+}
+
+type EntryRef = Pick<PlanEntry, "id" | "moveId" | "title">;
+
+/**
+ * Adds one task with `arrayUnion` rather than rewriting the entry. A whole
+ * write from a form that was open while the other phone marked a line would
+ * erase that mark; this touches `tasks` and nothing else.
+ */
+export function addPlanTask(entry: EntryRef, task: PlanTask, uid: string): Promise<void> {
+  const now = nowIso();
+  const parsed = planTaskSchema.parse(task);
+  const clean = Object.fromEntries(Object.entries(parsed).filter(([, v]) => v !== undefined));
+  const batch = writeBatch(db);
+  batch.update(doc(plan(entry.moveId), entry.id), { tasks: arrayUnion(clean), updatedAt: now, updatedBy: uid });
+  const logged = event(entry.moveId, uid, now, { change: "task_added", entryId: entry.id, title: entry.title, taskId: parsed.id, taskText: parsed.text });
+  batch.set(doc(activity(entry.moveId), logged.id), logged);
+  return batch.commit();
+}
+
+/**
+ * Removes one task and its mark, field by field, for the same reason. `task`
+ * must be the stored object, since `arrayRemove` matches by equality; the
+ * screen passes the one from the live entry.
+ */
+export function removePlanTask(entry: EntryRef, task: PlanTask, uid: string): Promise<void> {
+  const now = nowIso();
+  const batch = writeBatch(db);
+  batch.update(doc(plan(entry.moveId), entry.id), {
+    tasks: arrayRemove(task),
+    [`done.${task.id}`]: deleteField(),
+    updatedAt: now,
+    updatedBy: uid,
+  });
+  const logged = event(entry.moveId, uid, now, { change: "task_removed", entryId: entry.id, title: entry.title, taskId: task.id, taskText: task.text });
   batch.set(doc(activity(entry.moveId), logged.id), logged);
   return batch.commit();
 }

@@ -10,6 +10,7 @@ import type { PlanEntry } from "../../../domain";
 const marks: Array<{ entry: string; task: string; done: boolean }> = [];
 const lows: Array<{ entry: string; low: boolean }> = [];
 const saved: Array<{ entries: PlanEntry[]; change: string }> = [];
+const edits: Array<{ kind: "add" | "remove"; entry: PlanEntry; task: { id: string; text: string; who?: string; tier?: string } }> = [];
 
 vi.mock("../../../repositories", () => ({
   setTaskDone: async (entry: { id: string }, task: { id: string }, done: boolean) => {
@@ -17,6 +18,12 @@ vi.mock("../../../repositories", () => ({
   },
   setLowDay: async (entry: { id: string }, low: boolean) => {
     lows.push({ entry: entry.id, low });
+  },
+  addPlanTask: async (entry: PlanEntry, task: { id: string; text: string }) => {
+    edits.push({ kind: "add", entry, task });
+  },
+  removePlanTask: async (entry: PlanEntry, task: { id: string; text: string }) => {
+    edits.push({ kind: "remove", entry, task });
   },
   savePlanEntries: (entries: PlanEntry[], _uid: string, detail: { change: string }) => {
     saved.push({ entries, change: detail.change });
@@ -91,6 +98,7 @@ beforeEach(() => {
   marks.length = 0;
   lows.length = 0;
   saved.length = 0;
+  edits.length = 0;
 });
 
 describe("the plan", () => {
@@ -145,18 +153,30 @@ describe("the plan", () => {
     fireEvent.click(screen.getByText("Add a task"));
     fireEvent.change(screen.getByLabelText("Task"), { target: { value: "Return the library books" } });
     fireEvent.click(screen.getByText("Save task"));
-    expect(saved[0]?.change).toBe("task_added");
-    expect(saved[0]?.entries[0]?.tasks.at(-1)).toMatchObject({ who: "Nathan", tier: "must", text: "Return the library books" });
+    expect(edits[0]?.kind).toBe("add");
+    expect(edits[0]?.task).toMatchObject({ who: "Nathan", tier: "must", text: "Return the library books" });
+    expect(saved).toHaveLength(0);
+  });
+
+  it("writes an edit against the entry as it stands, not as it was when the form opened", () => {
+    const view = show([monday]);
+    fireEvent.click(screen.getByText("Add a task"));
+    const marked = { ...monday, done: { ...monday.done, c: { by: "u2", at: NOW } } };
+    view.rerender(
+      <Plan moveId="m1" uid="u1" entries={[marked]} loaded failed={false} retry={() => undefined} onBack={() => undefined} today="2026-11-30" />
+    );
+    fireEvent.change(screen.getByLabelText("Task"), { target: { value: "Late addition" } });
+    fireEvent.click(screen.getByText("Save task"));
+    expect(edits[0]?.entry.done).toHaveProperty("c");
   });
 
   it("removes a task only after a confirmation", () => {
     show([monday]);
     fireEvent.click(screen.getByText("Remove tasks"));
     fireEvent.click(screen.getByLabelText("Remove: Sort one drawer"));
-    expect(saved).toHaveLength(0);
+    expect(edits).toHaveLength(0);
     fireEvent.click(screen.getByText("Remove it"));
-    expect(saved[0]?.change).toBe("task_removed");
-    expect(saved[0]?.entries[0]?.tasks.map((t) => t.id)).toEqual(["a", "b", "d"]);
+    expect(edits[0]).toMatchObject({ kind: "remove", task: { id: "c" } });
   });
 
   it("takes a pasted plan and refuses a bad one with a sentence", () => {

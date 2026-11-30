@@ -1,7 +1,6 @@
 import { useState, type ReactNode } from "react";
 import {
   MAX_TASKS,
-  addTask,
   dayLabel,
   isDone,
   localDate,
@@ -13,13 +12,12 @@ import {
   planProgress,
   planTaskSchema,
   planToText,
-  removeTask,
   visibleTasks,
   type PlanEntry,
   type PlanTask,
   type PlanTier,
 } from "../../domain";
-import { savePlanEntries, setLowDay, setTaskDone, writeInBackground } from "../../repositories";
+import { addPlanTask, removePlanTask, savePlanEntries, setLowDay, setTaskDone, writeInBackground } from "../../repositories";
 import { newId, nowIso } from "../../repositories/shared";
 import { Button, Confirm, ErrorLine, Field, Screen, SubscriptionFailed, TextArea } from "../kit";
 
@@ -55,8 +53,10 @@ export function Plan({
 }) {
   const [picked, setPicked] = useState<string | null>(null);
   const [who, setWho] = useState<string | null>(null);
-  const [adding, setAdding] = useState<PlanEntry | null>(null);
-  const [removing, setRemoving] = useState<{ entry: PlanEntry; task: PlanTask } | null>(null);
+  // Ids, not snapshots: the form can sit open while the other phone marks a
+  // line, and what is written must come from the entry as it stands then.
+  const [addingId, setAddingId] = useState<string | null>(null);
+  const [removingIds, setRemovingIds] = useState<{ entryId: string; taskId: string } | null>(null);
   const [editing, setEditing] = useState(false);
   const [importing, setImporting] = useState(false);
   const [line, setLine] = useState<string | null>(null);
@@ -75,10 +75,17 @@ export function Plan({
     writeInBackground(setTaskDone(entry, task, !isDone(entry, task.id), uid), notReached);
   };
 
-  const saveWhole = (entry: PlanEntry, change: "task_added" | "task_removed", taskText: string) => {
+  const adding = entries.find((e) => e.id === addingId) ?? null;
+  const removingEntry = entries.find((e) => e.id === removingIds?.entryId) ?? null;
+  const removingTask = removingEntry?.tasks.find((t) => t.id === removingIds?.taskId) ?? null;
+  const setAdding = (entry: PlanEntry | null) => setAddingId(entry?.id ?? null);
+  const setRemoving = (next: { entry: PlanEntry; task: PlanTask } | null) =>
+    setRemovingIds(next ? { entryId: next.entry.id, taskId: next.task.id } : null);
+
+  const edit = (work: () => Promise<void>) => {
     setLine(null);
     try {
-      writeInBackground(savePlanEntries([entry], uid, { change, taskText }).written, notReached);
+      writeInBackground(work(), notReached);
     } catch (e) {
       console.error("Plan write refused", e);
       setLine("That change could not be saved. Check the task for anything too long.");
@@ -216,20 +223,21 @@ export function Plan({
           people={planPeople(adding)}
           isList={adding.kind === "list"}
           onSave={(task) => {
-            saveWhole(addTask(adding, task), "task_added", task.text);
+            if (adding.tasks.length >= MAX_TASKS) setLine("This day is full. Remove a task first.");
+            else edit(() => addPlanTask(adding, task, uid));
             setAdding(null);
           }}
           onCancel={() => setAdding(null)}
         />
       ) : null}
 
-      {removing ? (
+      {removingEntry && removingTask ? (
         <Confirm
           title="Remove this task?"
-          detail={removing.task.text}
+          detail={removingTask.text}
           confirmLabel="Remove it"
           onConfirm={() => {
-            saveWhole(removeTask(removing.entry, removing.task.id), "task_removed", removing.task.text);
+            edit(() => removePlanTask(removingEntry, removingTask, uid));
             setRemoving(null);
           }}
           onCancel={() => setRemoving(null)}

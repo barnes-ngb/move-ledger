@@ -83,8 +83,9 @@ export function visibleTasks(entry: PlanEntry, who: string | null): PlanTask[] {
   });
 }
 
+/** An own-property check, so a task whose id is `constructor` or `toString` is not read as marked off the prototype. */
 export function isDone(entry: PlanEntry, taskId: string): boolean {
-  return entry.done[taskId] !== undefined;
+  return Object.hasOwn(entry.done, taskId);
 }
 
 /** How many of the day's musts are marked, out of how many. The low-energy version counts its own tasks instead. */

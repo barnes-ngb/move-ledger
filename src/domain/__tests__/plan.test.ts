@@ -2,6 +2,7 @@ import { describe, expect, it } from "vitest";
 import {
   addTask,
   dayLabel,
+  isDone,
   localDate,
   parsePlanImport,
   pickToday,
@@ -76,6 +77,12 @@ describe("what a day shows", () => {
     const marked = { a: { by: "u1", at: NOW }, d: { by: "u1", at: NOW } };
     expect(planProgress(day("2026-11-30", { done: marked }))).toEqual({ done: 1, of: 2 });
     expect(planProgress(day("2026-11-30", { done: marked, lowDay: true }))).toEqual({ done: 1, of: 1 });
+  });
+
+  it("does not read a mark off the prototype for a task named like an Object method", () => {
+    const odd = day("2026-11-30", { tasks: [{ id: "constructor", who: "Nathan", tier: "must", text: "x" }, { id: "toString", who: "Nathan", tier: "must", text: "y" }] });
+    expect(isDone(odd, "constructor")).toBe(false);
+    expect(planProgress(odd)).toEqual({ done: 0, of: 2 });
   });
 
   it("removes a task together with its mark", () => {

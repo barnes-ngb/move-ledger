@@ -1,6 +1,8 @@
+import { useEffect } from "react";
 import { isFurniture, isVoided, type Container } from "../domain";
 import type { MoveContext } from "../hooks/useMove";
 import { useCare } from "../hooks/useCare";
+import { usePlan } from "../hooks/usePlan";
 import { useContainers } from "../hooks/useContainers";
 import { usePhotoCounts } from "../hooks/usePhotoCounts";
 import { AddBox } from "./box/AddBox";
@@ -8,6 +10,7 @@ import { BoxDetail } from "./box/BoxDetail";
 import { BoxList } from "./box/BoxList";
 import { FindBox } from "./box/FindBox";
 import { Care } from "./care/Care";
+import { Plan } from "./plan/Plan";
 import { SpaceAndWeight } from "./space/SpaceAndWeight";
 import { WeighBoxes } from "./space/WeighBoxes";
 import { useHistoryView } from "./history";
@@ -40,6 +43,8 @@ type View =
   | { name: "detail"; id: string; from: View }
   /** The care team: the doctors the household is choosing for after the move. See decisions/0006-care-page.md. */
   | { name: "care" }
+  /** The plan: the days left before the move and their tasks. See decisions/0010-plan-page.md. */
+  | { name: "plan" }
   /** Size and weight against the container, and the screen that weighs boxes one after another. ADR-0007. */
   | { name: "space" }
   | { name: "weigh" };
@@ -61,6 +66,18 @@ export function Home({ ctx, uid, onSetup }: { ctx: MoveContext; uid: string; onS
   const { containers, loaded, failed, retry } = useContainers(ctx.move?.id ?? null);
   const photoCounts = usePhotoCounts(ctx.move?.id ?? null, view.name === "list");
   const care = useCare(ctx.move?.id ?? null, view.name === "care");
+  const plan = usePlan(ctx.move?.id ?? null, view.name === "plan");
+
+  // A link ending in ?plan opens the plan, so it can be sent in a message.
+  // Only from the overview, and the query is dropped once it has been used,
+  // so a reload or a later launch does not push the screen a second time.
+  const openView = nav.open;
+  const atHome = view.name === "home";
+  useEffect(() => {
+    if (!atHome || !new URLSearchParams(window.location.search).has("plan")) return;
+    window.history.replaceState(window.history.state, "", window.location.pathname);
+    openView({ name: "plan" });
+  }, [atHome, openView]);
 
   // Every screen under this one goes home through the header title. Add box
   // is the exception and takes the header itself, because leaving it means
@@ -123,6 +140,20 @@ export function Home({ ctx, uid, onSetup }: { ctx: MoveContext; uid: string; onS
         loaded={care.loaded}
         failed={care.failed}
         retry={care.retry}
+        onBack={nav.back}
+      />
+    );
+  }
+
+  if (view.name === "plan") {
+    return (
+      <Plan
+        moveId={moveId}
+        uid={uid}
+        entries={plan.entries}
+        loaded={plan.loaded}
+        failed={plan.failed}
+        retry={plan.retry}
         onBack={nav.back}
       />
     );
@@ -258,6 +289,9 @@ export function Home({ ctx, uid, onSetup }: { ctx: MoveContext; uid: string; onS
 
       <div className="flex flex-col gap-4">
         <Button onClick={() => nav.open({ name: "add" })}>Add a box</Button>
+        <Button onClick={() => nav.open({ name: "plan" })} tone="quiet">
+          See today's plan
+        </Button>
         <Button onClick={() => nav.open({ name: "find" })} tone="quiet">
           Find a box
         </Button>

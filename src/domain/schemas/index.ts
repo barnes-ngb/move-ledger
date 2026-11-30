@@ -224,6 +224,8 @@ export const activityEventSchema = z.object({
     "member_removed",
     /** A change on the care team. `payload.change` names it. See decisions/0006-care-page.md. */
     "care_changed",
+    /** A change on the plan. `payload.change` names it. See decisions/0010-plan-page.md. */
+    "plan_changed",
   ]),
   occurredAt: isoString,
   payload: z.record(z.string(), z.unknown()),
@@ -274,6 +276,66 @@ export const careNeedSchema = z.object({
 });
 
 /**
+ * How much a task matters on its day. `must` is what the day is for. `more`
+ * is offered when there is energy left. `low` is shown only on a low-energy
+ * day, in place of the other two. See decisions/0010-plan-page.md.
+ */
+export const planTierSchema = z.enum(["must", "more", "low"]);
+
+/**
+ * One line a person can check off. The id is the key of its mark in `done`,
+ * so it is held to characters that are safe in a Firestore field path.
+ */
+export const planTaskSchema = z.object({
+  id: z.string().regex(/^[A-Za-z0-9_-]{1,40}$/),
+  /** Whose task it is, as the household writes it. A label, never an identifier. */
+  who: z.string().min(1).max(40),
+  tier: planTierSchema,
+  text: z.string().min(1).max(240),
+  /** A fixed clock time, written by a person. A task with one is shown on a low-energy day too. */
+  time: z.string().max(40).optional(),
+});
+
+export const planMarkSchema = z.object({
+  by: z.string().min(1),
+  at: isoString,
+});
+
+/**
+ * One entry on the plan: a day, or a standing list such as what stays out of
+ * the boxes. Held under the move because it expires with the move. A day's
+ * id is its date, so pasting the plan again lands on the same documents.
+ * See decisions/0010-plan-page.md.
+ */
+export const planEntrySchema = z
+  .object({
+    id: z.string().regex(/^[A-Za-z0-9_-]{1,40}$/),
+    moveId: z.string().min(1),
+    kind: z.enum(["day", "list"]),
+    /** Local calendar date, YYYY-MM-DD. Present on a day, absent on a list. */
+    date: z.string().regex(/^\d{4}-\d{2}-\d{2}$/).optional(),
+    title: z.string().min(1).max(80),
+    note: z.string().max(400).optional(),
+    /** Display order among lists, lowest first. Days sort by date. */
+    order: z.number().int().nonnegative(),
+    lunch: z.string().max(160).optional(),
+    dinner: z.string().max(160).optional(),
+    /** When the day's work stops, written by a person. */
+    stopAt: z.string().max(40).optional(),
+    /** A question to answer on this day, and what to cut when the answer is no. */
+    checkpoint: z.object({ question: z.string().min(1).max(200), ifBehind: z.string().min(1).max(400) }).optional(),
+    tasks: z.array(planTaskSchema).max(40),
+    /** Someone switched this day to its low-energy version. */
+    lowDay: z.boolean().optional(),
+    /** Marks keyed by task id. Written one key at a time so two phones do not overwrite each other. */
+    done: z.record(z.string(), planMarkSchema),
+    updatedAt: isoString,
+    updatedBy: z.string().min(1),
+  })
+  .refine((e) => (e.kind === "day") === (e.date !== undefined), { message: "A day has a date and a list does not", path: ["date"] })
+  .refine((e) => new Set(e.tasks.map((t) => t.id)).size === e.tasks.length, { message: "Two tasks share an id", path: ["tasks"] });
+
+/**
  * The paid-call counter for Estimate from photo, written only by the function
  * at `moves/{moveId}/usage/furnitureEstimates`. ADR-0009. The functions
  * package cannot import this file, so it carries a copy; keep the two alike.
@@ -297,3 +359,7 @@ export type ActivityEvent = z.infer<typeof activityEventSchema>;
 export type CareStatus = z.infer<typeof careStatusSchema>;
 export type CareProvider = z.infer<typeof careProviderSchema>;
 export type CareNeed = z.infer<typeof careNeedSchema>;
+export type PlanTier = z.infer<typeof planTierSchema>;
+export type PlanTask = z.infer<typeof planTaskSchema>;
+export type PlanMark = z.infer<typeof planMarkSchema>;
+export type PlanEntry = z.infer<typeof planEntrySchema>;

@@ -67,6 +67,16 @@ Why the split exists: most containers are boxes, but furniture and appliances ar
 
 **Care team.** The screen listing the doctors and practices the household is choosing for after the move. One card per `CareNeed`; each card holds its `CareProvider` options. On screen a provider is an option, and the household's current pick on a card is the lean. Code never says doctor; the interface never says provider or need. See decisions/0006-care-page.md.
 
+**Plan.** The screen showing the days left before the move, one at a time, and the standing lists beside them. One `PlanEntry` per day or list; each holds its `PlanTask` lines. On screen a task is a task, and on a list it is a line. Never "to-do", "schedule" or "checklist" in the interface. See decisions/0010-plan-page.md.
+
+**Low-energy day.** `lowDay` on a plan entry: the day is showing its smaller version. The interface says "Switch to a low-energy day" and "Show the full day".
+
+**Must. If there is energy. Low-energy version.** The three values of `tier` on a task: `must`, `more`, `low`. The interface never shows the stored value.
+
+**Fixed times.** Tasks that carry a `time`, such as an appointment. Shown first, and shown on a low-energy day too.
+
+**Checkpoint.** A question on a plan day with what to cut when the answer is no.
+
 ## Words not to use
 
 - Inventory. This tool tracks boxes, not objects. Using the word invites item-level scope.

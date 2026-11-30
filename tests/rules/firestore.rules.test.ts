@@ -584,3 +584,59 @@ describe("the care team", () => {
     await assertFails(getDoc(doc(anon, "moves", MOVE, "care", "n1")));
   });
 });
+
+describe("the plan", () => {
+  function planDoc(over: Record<string, unknown> = {}) {
+    return {
+      moveId: MOVE,
+      kind: "day",
+      date: "2026-11-30",
+      title: "Reset",
+      order: 0,
+      tasks: [{ id: "a", who: "Nathan", tier: "must", text: "Break down boxes" }],
+      done: {},
+      updatedAt: NOW,
+      updatedBy: NATHAN,
+      ...over,
+    };
+  }
+
+  it("a member can write and read an entry", async () => {
+    const db = env.authenticatedContext(NATHAN).firestore();
+    await assertSucceeds(setDoc(doc(db, "moves", MOVE, "plan", "n1"), planDoc()));
+    await assertSucceeds(getDoc(doc(db, "moves", MOVE, "plan", "n1")));
+    const other = env.authenticatedContext(SHELLY).firestore();
+    await assertSucceeds(getDoc(doc(other, "moves", MOVE, "plan", "n1")));
+    await assertSucceeds(setDoc(doc(other, "moves", MOVE, "plan", "n1"), planDoc({ updatedBy: SHELLY })));
+    await assertSucceeds(deleteDoc(doc(other, "moves", MOVE, "plan", "n1")));
+  });
+
+  it("the write must carry the writer's own uid and the move id", async () => {
+    const db = env.authenticatedContext(SHELLY).firestore();
+    await assertFails(setDoc(doc(db, "moves", MOVE, "plan", "n1"), planDoc({ updatedBy: NATHAN })));
+    await assertFails(setDoc(doc(db, "moves", MOVE, "plan", "n1"), planDoc({ moveId: "other", updatedBy: SHELLY })));
+  });
+
+  it("a stranger and a signed-out request see nothing", async () => {
+    await env.withSecurityRulesDisabled(async (ctx) => {
+      await setDoc(doc(ctx.firestore(), "moves", MOVE, "plan", "n1"), planDoc());
+    });
+    const stranger = env.authenticatedContext(STRANGER).firestore();
+    await assertFails(getDoc(doc(stranger, "moves", MOVE, "plan", "n1")));
+    await assertFails(getDocs(collection(stranger, "moves", MOVE, "plan")));
+    await assertFails(setDoc(doc(stranger, "moves", MOVE, "plan", "n2"), planDoc({ updatedBy: STRANGER })));
+    const anon = env.unauthenticatedContext().firestore();
+    await assertFails(getDoc(doc(anon, "moves", MOVE, "plan", "n1")));
+  });
+
+  it("a member can mark one task with a single-field update, pinned to themselves", async () => {
+    const db = env.authenticatedContext(SHELLY).firestore();
+    await env.withSecurityRulesDisabled(async (ctx) => {
+      await setDoc(doc(ctx.firestore(), "moves", MOVE, "plan", "n1"), planDoc());
+    });
+    const ref = doc(db, "moves", MOVE, "plan", "n1");
+    await assertSucceeds(updateDoc(ref, { "done.a": { by: SHELLY, at: NOW }, updatedAt: NOW, updatedBy: SHELLY }));
+    await assertFails(updateDoc(ref, { "done.a": { by: SHELLY, at: NOW }, updatedBy: NATHAN }));
+    await assertFails(updateDoc(ref, { moveId: "other", updatedBy: SHELLY }));
+  });
+});

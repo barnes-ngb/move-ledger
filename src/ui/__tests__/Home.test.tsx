@@ -76,6 +76,18 @@ vi.mock("../box/BoxList", () => ({
   ),
 }));
 
+vi.mock("../../hooks/usePlan", () => ({
+  usePlan: () => ({ entries: [], loaded: true, failed: false, retry: () => undefined }),
+}));
+vi.mock("../plan/Plan", () => ({
+  Plan: ({ onBack }: { onBack: () => void }) => (
+    <div>
+      <p>on the plan</p>
+      <button onClick={onBack}>plan back</button>
+    </div>
+  ),
+}));
+
 vi.mock("../care/Care", () => ({
   Care: ({ onBack }: { onBack: () => void }) => (
     <div>
@@ -169,6 +181,23 @@ describe("the move overview and the screens under it", () => {
     fireEvent.click(screen.getByText("See all boxes"));
     expect(screen.getByText(/on the list/)).toBeDefined();
 
+    await pressSystemBack();
+    await waitFor(() => expect(screen.getByText("Add a box")).toBeDefined());
+  });
+
+  it("reaches the plan from the overview and comes back the same way", async () => {
+    open();
+    fireEvent.click(screen.getByText("See today's plan"));
+    expect(screen.getByText("on the plan")).toBeDefined();
+    await pressSystemBack();
+    await waitFor(() => expect(screen.getByText("Add a box")).toBeDefined());
+  });
+
+  it("opens the plan from a link ending in ?plan and drops the query", async () => {
+    window.history.replaceState(window.history.state, "", "/?plan");
+    open();
+    await waitFor(() => expect(screen.getByText("on the plan")).toBeDefined());
+    expect(window.location.search).toBe("");
     await pressSystemBack();
     await waitFor(() => expect(screen.getByText("Add a box")).toBeDefined());
   });

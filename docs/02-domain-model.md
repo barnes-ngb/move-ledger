@@ -17,6 +17,7 @@ moves/{moveId}/containers/{containerId}
 moves/{moveId}/photos/{photoId}
 moves/{moveId}/activity/{eventId}
 moves/{moveId}/care/{needId}
+moves/{moveId}/plan/{entryId}
 ```
 
 Photos are a move-level collection rather than a subcollection of container so that the pending-upload query does not require a collection group index.
@@ -298,6 +299,7 @@ interface ActivityEvent {
     | "photo_deleted"
     | "title_changed"
     | "member_removed"         // payload: memberId, uid, displayName, the range
+    | "plan_changed"           // payload: change, and the entry's id and title and the task's id and text where there is one. See PlanEntry.
     | "care_changed";          // payload: needId, title, change, and the option's id, name, status where there is one. See CareNeed.
   occurredAt: string;
   payload: Record<string, unknown>;
@@ -337,9 +339,46 @@ interface CareProvider {
 
 The card is written whole on every change, in one batch with a `care_changed` activity event whose payload names the change (`card_added`, `card_edited`, `card_removed`, `option_added`, `option_edited`, `option_removed`, `status_changed`, `lean_changed`, `imported`) and, where there is one, the option's id, name and status. Optional fields are absent rather than undefined, because Firestore refuses an explicit undefined. Two phones editing one card offline resolve last-write-wins, which ADR-0002 accepted for the move. Nothing about a provider is ever committed to this repository; the list is entered in the app, or pasted into it in the import shape in `src/domain/care.ts`.
 
+## PlanEntry
+
+One entry on the plan screen: a day before the move with its tasks, or a standing list such as what stays out of the boxes. Added 2026-11-29 by ADR-0010. Held under the move because it expires with the move.
+
+```ts
+interface PlanEntry {
+  id: string;                  // a day's id is its date; a list's id is given. Letters, digits, _ and - only
+  moveId: string;
+  kind: "day" | "list";
+  date?: string;               // YYYY-MM-DD, local. On a day, never on a list
+  title: string;               // 1 to 80 chars
+  note?: string;
+  order: number;               // display order among lists; days sort by date
+  lunch?: string;
+  dinner?: string;
+  stopAt?: string;             // when the day's work stops, as a person wrote it
+  checkpoint?: { question: string; ifBehind: string };
+  tasks: PlanTask[];           // at most 40, ids unique within the entry
+  lowDay?: boolean;            // the day is switched to its low-energy version
+  done: Record<string, { by: string; at: string }>;  // marks, keyed by task id
+  updatedAt: string;
+  updatedBy: string;           // uid, pinned by the rules
+}
+
+interface PlanTask {
+  id: string;                  // letters, digits, _ and - only: it is a field path under `done`
+  who: string;                 // a label the household writes, not a member reference
+  tier: "must" | "more" | "low";
+  text: string;
+  time?: string;               // a fixed clock time; shown on a low-energy day too
+}
+```
+
+A mark is written as a single-field update on `done.<taskId>`, and removed with a field delete, so two phones marking different lines of one day both land. The low-energy switch is written the same way. Adding a task is an `arrayUnion` on `tasks` and removing one is an `arrayRemove` with a field delete of its mark, for the same reason. Only the paste-import writes entries whole. Every write logs a `plan_changed` activity event in the same batch, with `payload.change` one of `imported`, `task_checked`, `task_unchecked`, `task_added`, `task_removed`, `low_day_on`, `low_day_off`.
+
+A full day shows `must` and `more`. A low-energy day shows `low` and any task with a `time`. Pasting an entry that is already stored replaces it and keeps the marks of tasks whose ids survive.
+
 ## Identity rules
 
-- Every entity uses a Firestore auto-ID.
+- Every entity uses a Firestore auto-ID, except a `PlanEntry`, whose id is its date or a given list id so that a pasted plan lands on the same documents.
 - `sequenceNumber` is unique within a move and is drawn from the creating member's assigned range.
 - `displayCode` is `sequenceNumber` zero-padded to three digits, and wider when the number is. A third member numbers from 1000, so four-digit codes exist as of APPLY-15: `toDisplayCode(1000)` is `"1000"`, the schema accepts three digits or more, and the Find keypad's `MAX_DIGITS` is four.
 - A zone name, color, or short code may change without affecting container identity.

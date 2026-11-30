@@ -383,6 +383,39 @@ One card per need, in display order. On a card: the title, the note under it, th
 
 No suggestions from the app, no sync from any outside list, nothing about visits beyond the status and a note. See ADR-0006.
 
+## 6b. Plan
+
+Added 2026-11-29, ADR-0010. Reached from the move overview by "See today's plan", and by a link ending in `?plan`. Back returns to the overview; the header title goes home.
+
+### Purpose
+
+Either person looks once and knows what today is for, who has it, what dinner is, and when to stop. One tap marks a line, and the other phone shows the mark.
+
+### Shows
+
+A row of day tabs in date order, with today outlined and a "Lists" tab at the end when there are lists. The screen opens on today; when the plan has no entry for today it opens on the next day ahead.
+
+For a day: the date, the title, the note, and how many musts are marked. A filter for whose tasks to show, offered when the day names more than one person. Tasks under "Fixed times", "Must" and "If there is energy"; on a low-energy day, "Fixed times" and "Low-energy version" only. Then lunch, dinner and the stop time, and the checkpoint when the day has one.
+
+For the lists: one card per list with its lines.
+
+### Actions
+
+- Mark a task or a line: one tap on the row, and a second tap unmarks it. Written as a single field, so two phones do not undo each other.
+- Switch to a low-energy day, Show the full day: one tap, shared.
+- Add a task: text, who, an optional fixed time, and Must, If there is energy or Low-energy version. On a list, Add a line is offered while removing is on.
+- Remove tasks turns on a Remove control beside each row; each removal asks first. Stop removing turns it off.
+- Paste a plan: text in the import shape. An entry already stored is replaced and keeps the marks of tasks whose ids survive. Entries not in the paste are left alone. A bad paste is refused with one sentence and nothing is written.
+- Copy as text: the whole plan to the clipboard. This is the export for this data.
+- Every write logs a `plan_changed` activity event in the same batch.
+
+### States
+
+- Loading: "Loading" until the listener first delivers.
+- Empty: "No plan yet." with Paste a plan as the primary button.
+- Error: the listener stopping shows "Cannot load the plan" with a retry. A write that does not reach the server says so in one line and stays saved on the phone.
+- Offline: the plan reads from the local cache and marks are queued, the same as a box.
+
 ## 6b. Space and weight
 
 Added 2026-11-14, ADR-0007. Reached from the move overview by "Space and weight". Back returns to the overview; the header title goes home.

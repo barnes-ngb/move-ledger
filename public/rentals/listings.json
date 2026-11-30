@@ -1,5 +1,5 @@
 {
-  "edition": "Nov 29, 2026",
+  "edition": "Nov 30, 2026",
   "note": "Clarks Mill toured Nov24, household loved everything with no compromise. Screenshot of Progress application Overview shows Nathan submitted Tue Nov24 but Shelly's co-applicant portion not submitted; property team review starts only after Shelly submits. $2133.98/mo direct application estimate incl ordinary Sunny and Belle; chose intended Dec4/18-month term, verify final saved selection. No approval, security-deposit payment, hold or signed lease proven. Historical ratings preserved. Other tours remain unchanged.",
   "homes": [
     {
@@ -809,7 +809,7 @@
       "id": "beavercreek",
       "name": "828 Beaver Creek Dr",
       "city": "Burleson",
-      "rent": 1915,
+      "rent": 1910,
       "rating": 4.5,
       "basis": "Nathan",
       "ratingStatus": "tentative",
@@ -817,11 +817,11 @@
       "trackedOn": "2026-11-06",
       "checkpoint": "2026-11-23",
       "url": "https://rentprogress.com/property-details/828-beaver-creek-dr/burleson/tx/76028/316204",
-      "priceBasis": "Nov16 live Progress manager advertised 12/13-month BASE; +$29.98 mandatory recurring, excludes both ordinary pets",
-      "petGate": "Progress generally permits 2 pets, but Sunny and cat/HOA approval pending",
-      "priceNote": "Nov16 manager live listing $1,915 BASE for a 12- or 13-month lease +$19.99 smart-home +$9.99 utility service = $1,944.98 recurring BEFORE Sunny and Belle, usage-based utilities and insurance. Quoted other lease lengths vary. Generic past Progress two-pet rent estimate $144/month would produce illustrative $2,088.98 only if actually applicable; no individual pet approval or final quote. Occupied; lease start advertised after Dec7. Required $55/application adult, $125 nonrefundable administration, $30 utility setup; refundable security deposit $1,915–$2,872.50 subject to screening. $500 holding fee credited to first rent if a lease is executed and refundable if home is not available/ready on agreed move-in date, otherwise terms apply. No application/holding payment authorized. Page says some address-matched photos virtually staged; present condition not verified.",
-      "fit": "Nathan tentatively rates this home 4.5/5, NOT Shelly confirmed. One-story approx 1,675 sqft. Manager 4BR/2BA; historic address-matched floor plan appears 3 bedrooms plus approx 11x7 separate office. 2020 listing photos show hard floors, grassy fenced yard, primary tub and double vanity but current conditions and fence perimeter unverified; some images virtually staged. Kitchen looks compact compared with Hearthstone; inspect current finishes/bedroom floors/laundry location.",
-      "status": "Nov17 public Progress manager still showing $1,915 base 12/13mo + $29.98 required recurring, occupied and lease start after Dec7. Chloe T. automated bot emailed Nov16 that an incomplete application workflow had expired for missing applications/payments; no evidence user submitted any application, made payment or held a home. No Thanksgiving showing confirmed.",
+      "priceBasis": "Nov30 retrieved official manager snapshot (crawled last week) $1,910 base 12/13 months; excludes pets. Other snapshot $1,915; Nov29 evening Zumper alert $2,060 total, scope/term unspecified. Current binding quote unknown.",
+      "petGate": "Official general Progress policy allows up to three dogs/cats and lists $144/mo for two; golden retriever not on general restricted-breed list. Individual dog/cat and property/HOA rules unverified.",
+      "priceNote": "Official snapshot $1,910 base 12/13 months +$19.99 smart home +$9.99 utility service = $1,939.98 pre-pet recurring. Progress official pet policy retrieved Nov30 states $144/month for two ordinary pets, implying $2,083.98 if applicable and approved. Other manager snapshot $1,915; Zumper Nov29 evening $2,060 advertised total, components/term unclear. $55/adult application, $125 admin, $30 utility setup; refundable deposit $1,910–$2,865 in $1,910 snapshot. Coming-soon $500 holding fee credited to first rent on executed lease, refund if unavailable/not ready on agreed date; no payment authorized. Actual pet approval, possession, lease term and fresh quote unknown.",
+      "fit": "Nathan tentative 4.5/5, not Shelly-rated. Exact-address manager floor plan labels 3 bedrooms plus enclosed 11x7 office; manager advertises 4BR. Dec2020 photos show hard flooring in sampled bedrooms and living, light warm neutrals, compact 9x11 kitchen with pass-through and light wood cabinets, primary garden tub plus separate shower, two sinks indicated on plan, hall tub, grass and wood fence visible. Current condition, full fence, laundry placement and refrigerator inclusion not verified. Some images may be virtually staged. Garage plan 18x11 conflicts with advertised 2-car.",
+      "status": "Nov30 official listing snapshot still occupied/coming soon, advertised lease start after Dec7 (earliest, not cutoff); current availability and agreed December start unverified. Nov29 evening Zumper price alert $2,060 total, no fee breakdown/term. No confirmed showing or application.",
       "petBlocked": false,
       "readiness": {
         "dog": {
@@ -834,15 +834,15 @@
         },
         "availability": {
           "status": "pending",
-          "detail": "Occupied; manager advertises lease start after Dec7. No confirmed holiday showing or possession date."
+          "detail": "Occupied, manager snapshot says lease start after Dec7; no agreed date or actual possession confirmed."
         },
         "cost": {
           "status": "pending",
-          "detail": "Nov16 $1,915 base 12/13mo +$29.98 fixed = $1,944.98 PRE-pet. $2,088.98 only if generic old $144/month 2-pet estimate applies. Pet consent and final fees not granted."
+          "detail": "Official snapshot $2,083.98 estimated with general two-pet policy; current quote and property-specific charges unverified."
         },
         "lease": {
           "status": "pending",
-          "detail": "Occupied; advertised after Dec7, Dec8–15 requested but no approved start"
+          "detail": "Advertised 12/13 months $1,910 in retrieved snapshot; latest acceptable start and final rate unknown."
         },
         "photos": {
           "status": "conflict",
@@ -858,16 +858,21 @@
         }
       },
       "questions": [
-        "Showing while occupied / video",
-        "Updated bath, kitchen and yard photos",
-        "Two-pet quote and deposit",
-        "Refundable deposit $1,920–$2,880; verify final amount, credited holding-fee terms"
+        "Updated exact-house photos or authorized remote walkthrough after vacancy",
+        "Current 12/13-month fee quote and both ordinary pets/HOA",
+        "Actual earliest and latest lease start, deposit and holding-fee terms",
+        "Refrigerator inclusion, washer/dryer hookups, garage size and fence gates"
       ],
-      "checksUpdatedOn": "2026-11-20",
-      "allInEstimate": 2088.98,
-      "allInBasis": "Illustrative only: Nov16 $1,915 12mo base + $29.98 mandatory fixed + old generic $144 two-pet estimate; NOT verified property-specific pet approval or quote.",
+      "checksUpdatedOn": "2026-11-30",
+      "allInEstimate": 2083.98,
+      "allInBasis": "Conditional: official manager snapshot $1,910 base (12/13 months) + $29.98 fixed + official generic two-pet rate $144. Not property-specific pet approval or binding quote. Conflicting portal total $2,060.",
       "contactUpdate": "Nov16 9:35AM UTC email from Chloe T. automated leasing bot states an unfinished application workflow expired. This is NOT evidence an actual application was submitted, no payments or hold. Does not answer Nov22/25/28 resident-approved tour, pet approval or Dec8–15 possession. https://mail.google.com/mail/u/?authuser=nathan.xb9753%40gmail.com#all/1a1e50033415aa6a",
-      "priceUpdatedOn": "2026-11-16"
+      "priceUpdatedOn": "2026-11-30",
+      "floorPlanReview": {
+        "date": "2026-11-30",
+        "source": "https://photos.rentprogress.com/WebPhotos/Dallas/316204/02-FloorPlan_20201219113601/02-FloorPlan_20201219113601-md.jpg",
+        "limitations": "Manager exact-address archival floor plan/Dec2020 imagery, not current inspection."
+      }
     },
     {
       "id": "garrison",
@@ -1511,6 +1516,12 @@
     }
   ],
   "updates": [
+    {
+      "date": "Nov 30",
+      "tag": "FLOOR PLAN + FEE REVIEW",
+      "title": "Beaver Creek renewed review; Grand Prairie flex-room discovery",
+      "detail": "Beaver Creek prior tentative Nathan 4.5 retained; exact-address archived floor plan shows enclosed 11x7 office plus three bedrooms, older photos show primary tub and grassy fenced yard but compact kitchen. Manager snapshot $1,910 base 12/13 months + $29.98 fixed + general $144 two-pet rent = conditional $2,083.98; Zumper $2,060 total has unspecified components. Occupied, start after Dec7; no binding quote or pet approval. Added unrated Dorris Grand Prairie older inventory at $2,095, partial exact-photo review; mandatory package and both pets unresolved. No new human lease response found."
+    },
     {
       "date": "Nov 29",
       "tag": "PRICE AND TERMS",
@@ -2446,7 +2457,7 @@
     "interpretation": "Both areas have reported incidents. It would be misleading to call Hidden Lake safer because it feels wooded, or Clarks Mill unsafe from mapped counts alone; need common datasets and rates before comparing risk."
   },
   "searchSweep": {
-    "asOf": "2026-11-29",
+    "asOf": "2026-11-30",
     "scope": "Fresh discovery: Benbrook, Cedar Hill, Glenn Heights, Midlothian, Alvarado",
     "criteria": "Detached family house, four bedrooms or three plus genuine separate office; dog and cat both must be acceptable under ordinary property rules, full fenced yard/grass, preferred $2,400/month total with ordinary pets; distances to Irving job and Alvarado grandparents matter",
     "ranking": "Unrated listing leads, not photo-confirmed matches. No automatic promotion.",
@@ -2596,6 +2607,18 @@
         "status": "Older rental inventory; Nov9 reduction advertised; current quote not verified directly.",
         "recommendation": "Watch only; 24-month commitment and 12-month cost are significant compromises; tub and grass unverified.",
         "listingUrl": "https://www.redfin.com/TX/Fort-Worth/5516-Helmick-Ave-76107/home/31476979"
+      },
+      {
+        "address": "213 W Dorris Dr, Grand Prairie TX 75051",
+        "monthlyBase": 2095,
+        "bedrooms": 3,
+        "baths": 2,
+        "sqft": 1700,
+        "description": "Older one-story detached house with front bonus/flex room; garage and established trees. Inspected 10 RentalSource exact-address photos: hard floors in shown living area, warm neutral walls, white kitchen cabinets, compact partially separated kitchen. Bedrooms, baths and backyard not shown in sampled gallery; enclosed flex not established.",
+        "petGate": "Case-by-case; third-party pet screening sets rent/deposit; both pet eligibility and required resident benefits package cost unknown.",
+        "status": "RentalSource Sept24 initial $2,299, Oct17 $2,149, Nov17 $2,095; 67 days on portal; newly discovered Nov30, not new market arrival. Earlier MLS active at $2,149; current availability inquire.",
+        "recommendation": "Watch only, unrated. Verify office enclosure, bathtub, flooring, yard/fence, refrigerator, fee-inclusive total, lease and possession. Older MLS snapshot $2,149 security deposit/$500 pet deposit, not current quote. November-only concession not assumed.",
+        "listingUrl": "https://www.rentalsource.com/details/213-w-dorris-dr-grand-prairie-tx-84443318/"
       }
     ],
     "exclusions": [

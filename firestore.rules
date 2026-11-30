@@ -95,6 +95,17 @@ service cloud.firestore {
         allow delete: if isMember(moveId);
       }
 
+      // The plan: one document per day or list, members only. See
+      // decisions/0010-plan-page.md. A mark is a single-field update, so the
+      // same two pins hold for a whole write and for a mark.
+      match /plan/{entryId} {
+        allow read: if isMember(moveId);
+        allow create, update: if isMember(moveId)
+          && request.resource.data.moveId == moveId
+          && request.resource.data.updatedBy == request.auth.uid;
+        allow delete: if isMember(moveId);
+      }
+
       match /activity/{eventId} {
         allow read: if isMember(moveId);
         allow create: if isMember(moveId)

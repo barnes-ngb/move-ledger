@@ -9,5 +9,6 @@ export * from "./export";
 export * from "./summary";
 export * from "./contents";
 export * from "./care";
+export * from "./plan";
 export * from "./space";
 export * from "./furniture";

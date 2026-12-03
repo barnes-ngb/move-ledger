@@ -1248,16 +1248,14 @@
         "assumptions": "Confirmed 12-month term and first-full-month concession in written approval; final lease not yet verified. Both pets must pass screening; no additional mandatory fees assumed; excludes gas, lawn, delivery/installation, prorated rent; first-year expenses exclude refundable deposit."
       },
       "applicationStatus": {
-        "state": "approved-holding-paid",
-        "asOf": "2026-12-02",
+        "state": "lease-issued",
+        "asOf": "2026-12-03",
         "adultApplicationsSubmitted": 2,
         "petScreeningsSubmitted": 2,
-        "petApproval": "pending",
-        "hold": "payment processor receipt Dec1; management acknowledgment pending",
-        "lease": "awaiting generation/signature; not verified executed",
-        "newPortalMessages": "Approval verified by email; no new lease document found.",
-        "status": "lease-issued",
-        "detail": "Lease issued Dec2; not verified signed."
+        "petApproval": "Two-pet charges posted; named pet addenda unverified",
+        "hold": "Management acknowledged Dec2",
+        "lease": "Issued Dec2, signatures and execution unverified",
+        "newPortalMessages": "Dec3 reminder; 48h from original lease receipt."
       }
     },
     {

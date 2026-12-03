@@ -1,5 +1,5 @@
 {
-  "edition": "Dec 2, 2026",
+  "edition": "Dec 3, 2026",
   "note": "Clarks Mill toured Nov24, household loved everything with no compromise. Screenshot of Progress application Overview shows Nathan submitted Tue Nov24 but Shelly's co-applicant portion not submitted; property team review starts only after Shelly submits. $2133.98/mo direct application estimate incl ordinary Sunny and Belle; chose intended Dec4/18-month term, verify final saved selection. No approval, security-deposit payment, hold or signed lease proven. Historical ratings preserved. Other tours remain unchanged.",
   "homes": [
     {
@@ -362,7 +362,7 @@
       "id": "northview",
       "name": "236 Northview Ter",
       "city": "Burleson",
-      "rent": 2113,
+      "rent": 2123,
       "rating": 4.8,
       "basis": "Shelly",
       "checkpoint": "2026-11-22",
@@ -372,7 +372,7 @@
       "petGate": "Cats and large dogs listed; screening pending",
       "priceNote": "AMH virtual assistant Nov25 1:48 PM CT reduced total required monthly price from $2,148 to $2,113, excludes conditional and one-time charges. Both pet rents/approval, term and actual December cutoff unknown. Nov26 marketing follow-up does not confirm a hold.",
       "fit": "Shelly reviewed 236 Northview Terrace on Nov 4 and said she likes it, tentatively about 4.5/5. This supersedes the earlier assistant-predicted 3.8/5; she has NOT explicitly ranked it ahead of Clarks Mill. One-story 4BR/2BA, 1,798 sq ft; open island kitchen, granite, light walls and LVP in main spaces are advertised/visible in listing material. Actual backyard grass/fencing, bathtub location, bedroom floors and laundry-to-primary proximity remain incompletely verified; listing imagery and plans may be illustrative.",
-      "status": "AMH Nov25 price reduction to $2,113 required monthly total before conditional pets; Nov26 follow-up marketing. Toured Nov23, initial impression okay. No new lease-start confirmation.",
+      "status": "Dec2 AMH automated message updated required monthly total from $2,113 to $2,123 excluding conditional pet costs. 14-month promotion for move-in by Dec31 publicly advertised; no individual approval or hold. Previously toured, okay.",
       "ratingStatus": "Shelly-confirmed 4.8/5 on user's locally edited Move Ledger screenshot shared Nov 18, 2026; supersedes prior tracker provisional rating",
       "ratingUpdatedOn": "2026-11-18",
       "readiness": {
@@ -390,7 +390,7 @@
         },
         "cost": {
           "status": "pending",
-          "detail": "AMH virtual assistant Nov25 1:48 PM CT reduced total required monthly price from $2,148 to $2,113, excludes conditional and one-time charges. Both pet rents/approval, term and actual December cutoff unknown. Nov26 marketing follow-up does not confirm a hold."
+          "detail": "$2,123 required monthly total per Dec2 AMH message; conditional pet costs and term-specific quote not confirmed."
         },
         "lease": {
           "status": "conflict",
@@ -414,9 +414,9 @@
         "Pet charges and approval",
         "Bedroom floors, tub, grass and photo source"
       ],
-      "checksUpdatedOn": "2026-11-23",
+      "checksUpdatedOn": "2026-12-03",
       "contactUpdate": "Nov13 2:36pm CT AMH Amy T virtual leasing assistant: advertised total $2,228→$2,198, required recurring included, pet/conditional charges extra; no new move-in timing approval. https://mail.google.com/mail/u/?authuser=nathan.xb9753%40gmail.com#all/1a1d69fd601557b1 | Nov18/19 TOUR STATUS: Screenshot Nov18 shows Zillow tour-request form filled proposing Mon Nov23, Tue Nov24 or Wed Nov25 afternoons. No proof form was submitted, no slot or confirmation. AMH earlier offered self-tours 8AM–8PM; Nov20 latest start remains unresolved. Nov20 tour instructions verified from Amy T email Nov8: Let Yourself In 8am–8pm, no appointment required; access and current listing status recheck before travel. https://mail.google.com/mail/u/?authuser=nathan.xb9753%40gmail.com#all/1a1bbc69005ffab0 | Nov20 3:59pm CT AMH virtual leasing assistant Amy T: total price dropped $2198→$2148 including required recurring before pet/conditional charges, without 12mo/Dec-start approval. https://mail.google.com/mail/u/?authuser=nathan.xb9753%40gmail.com#all/1a1faf8f04aada4c | Nov21 Homes.com listing marketing displays 14mo promo with move-in by Dec31 2026, contradicting older Nov20 latest-start answer; status/lease still blocked by conflict.",
-      "priceUpdatedOn": "2026-11-25",
+      "priceUpdatedOn": "2026-12-02",
       "priceAlertUrl": "https://mail.google.com/mail/u/?authuser=nathan.xb9753%40gmail.com#all/1a1faf8f04aada4c",
       "tourSchedule": {
         "status": "pending",
@@ -1117,31 +1117,31 @@
       "ratingUpdatedOn": "2026-11-25",
       "url": "https://www.zumper.com/address/1121-hidden-lk-dr-burleson-tx-76028-usa",
       "priceBasis": "Dec1 written application approval: Dec14 move-in, 12 months, $1,000 first-full-month concession; $2,275 base confirmed in Dec1 applicant portal.",
-      "petGate": "Both ordinary pets eligible per Nov30 office phone conversation and screening submitted; final approval pending.",
+      "petGate": "Two-pet charges posted ($500 upfront, $29.03 prorate); verify both animals named in executed pet addendum.",
       "petBlocked": false,
-      "priceNote": "Dec1 written approval confirms 12-month term, $1,000 first-full-month concession and Dec14 move-in; $2,275 base confirmed in application portal. Conditional $2,325/mo including $25 per ordinary pet if both approved and no other mandatory fees. $2,275 refundable holding fee and $150 nonrefundable admin payment received Dec1; holding fee credited to security deposit under application terms after signing, not to move-in rent/fees. $250 one-time nonrefundable pet fee per approved pet; $25 screening each. Exact prorate, additional charges and pet approval pending.",
+      "priceNote": "$1,850 actual move-in balance posted Dec2, $1,320.97 rent + $500 pet fees + $29.03 pet rent. Due Dec14, voucher only before move-in. $2,425 holding/admin received. $2,325 recurring rent/pets supported by quote and ledger; other mandatory charges to verify in lease.",
       "fit": "User-confirmed Nov25 4.9/5. House was personally toured and liked; separate dedicated office in addition to 3 bedrooms verified. Backyard photos show extensive bare/shaded dirt, patchy grass and fencing/gates. Nov25 Chelsea says backyard leased AS-IS and owner will not provide lawn improvements. Dec1 Chelsea conditionally permits changes not affecting the home's integrity; confirm specific work; no rent credit granted; drainage and pet-safe latches still unverified. Landlord supplies no fridge/washer/dryer; household has washer/dryer, only needs refrigerator.",
-      "status": "Dec 2 verification: Open House Dec1 written application approval confirms 12-month term, Dec14 move-in and $1,000 first-full-month concession at quoted $2,275 base. Required holding fee and admin payment received by payment processor Dec1; management acknowledgement and executed lease not yet verified. Both pet screening submissions received; individual final pet approvals and full move-in statement pending. Chelsea Dec1 conditionally permits changes that do not affect home integrity; specific yard work should be confirmed before proceeding. PODS canceled; truck move instead.",
+      "status": "Dec3: management acknowledged holding payment Dec2; home removed from Rently touring; lease sent Dec2, reminder Dec3, signatures not verified. 48h signature deadline from original receipt, sequential signatures for adult co-tenants. Dec14 move-in, 12-month term, $2,275 rent and $1,000 first-full-month concession confirmed. Posted move-in balance $1,850 ($1,320.97 rent, $500 one-time pet fees, $29.03 prorated pet rent), due by Dec14 using RentMoney voucher, not yet verified paid. Pet charges support both-pet acceptance but named pet addenda not verified. Gas Atmos, water Bethesda Water Supply, electricity retailer service confirmed for Dec14; earlier municipal-water estimate not applicable as quoted. Access instructions on move-in date after prerequisites. Yard as-is; conditional permission for non-integrity-affecting improvements. PODS canceled.",
       "readiness": {
         "dog": {
           "status": "pending",
-          "detail": "Screening submission confirmed Nov30; final decision pending."
+          "detail": "Dec2 two-pet fees posted; named pet authorization/addendum not independently verified."
         },
         "cat": {
           "status": "pending",
-          "detail": "Screening submission confirmed Nov30; final decision pending."
+          "detail": "Dec2 two-pet fees posted; named pet authorization/addendum not independently verified."
         },
         "availability": {
           "status": "yes",
-          "detail": "Written approval Dec1 and holding payment receipt verified; pending management acknowledgement and signed lease. Not available as an ordinary backup."
+          "detail": "Management acknowledged holding fee Dec2; Rently removed touring Dec2; lease delivered, signatures pending."
         },
         "cost": {
           "status": "pending",
-          "detail": "Dec1 written approval confirms 12-month term, $1,000 first-full-month concession and Dec14 move-in; $2,275 base confirmed in application portal. Conditional $2,325/mo including $25 per ordinary pet if both approved and no other mandatory fees. $2,275 refundable holding fee and $150 nonrefundable admin payment received Dec1; holding fee credited to security deposit under application terms after signing, not to move-in rent/fees. $250 one-time nonrefundable pet fee per approved pet; $25 screening each. Exact prorate, additional charges and pet approval pending."
+          "detail": "$1,850 actual move-in balance posted Dec2, $1,320.97 rent + $500 pet fees + $29.03 pet rent. Due Dec14, voucher only before move-in. $2,425 holding/admin received. $2,325 recurring rent/pets supported by quote and ledger; other mandatory charges to verify in lease."
         },
         "lease": {
           "status": "pending",
-          "detail": "Dec14 move-in and 12 months confirmed in writing Dec1. Holding/admin payment received by processor. Lease document/signature not yet verified."
+          "detail": "Lease issued Dec2; reminder Dec3. 48h from receipt; sequential signatures, all addenda and execution still unverified."
         },
         "photos": {
           "status": "yes",
@@ -1156,8 +1156,8 @@
           "detail": "Self-guided tour completed Nov25; dedicated office confirmed, house rated 4.9/5. Yard as-is concern remains."
         }
       },
-      "checksUpdatedOn": "2026-12-02",
-      "contactUpdate": "DIRECT HUMAN REPLY Nov16 1:32PM CST, Chelsea Holguin: $2,275 current listing base, $1,000 off first full month; two pets generic per-pet fee schedule $25/month, $250 nonrefundable, $25 verification; $50 application/adult, deposit min first month's rent subject to credit, $150 admin. No refrigerator/washer/dryer, no HOA, fireplace decorative. Agent sent authentic exact-house InsideMaps tour, offered help to arrange showing and asked if working with an agent. No individual Golden Retriever/cat consent, firm Dec lease start, 12-month term, exact tour times or booking. https://mail.google.com/mail/u/?authuser=nathan.xb9753%40gmail.com#all/1a1e5d91d42c2801 | Nov23 Nathan visited/attempted Hidden Lake but could not reach Chelsea for an interior tour. A Nov23 6:26 PM follow-up email is outgoing only, not Chelsea accepting. Main office 972-525-4006 is the next contact. | Nov24 Chelsea human reply CONFIRMS self-tour Wednesday Nov25 anytime before 8 PM; Rently emails code on day of showing. No fixed start hour, application or permission for both pets/December lease. https://mail.google.com/mail/u/0/#all/1a20e91363081a81 | Nov25 Rently day-of access email received 7:11 AM CST. Open private instructions at property; no access secrets stored. | Nov25 firsthand visit: liked the house, separate office confirmed. Nov25 email SENT to Chelsea (same inquiry thread) asking about lawn/bare dirt improvement and possible owner-funded sod/drainage assessment vs approved tenant work, ordinary Sunny/Belle approval and fees, December lease and full costs. No agent reply yet.\nNOV25 2:16PM CT CHELSEA ACTUAL REPLY: Chelsea Nov25 2:16 PM CT explicitly says owner will lease yard AS-IS and is NOT willing to provide additional lawn care/improvements. She repeats pet fees $25 verification per pet during application, $250 NONREFUNDABLE one-time fee per pet upon approval, and $25/month per pet, and says EVERY pet must undergo a pet application: she CANNOT preapprove Sunny/Belle. She reconfirms CURRENT base rent $2,275. She refers to older cost breakdown. She does NOT answer request for renter-funded improvement permission/rent credit, latest $1,000 concession, lease length/December start or additional recurring packages. User has not approved pet screening or submitted Hidden Lake application.\nNov30 household-reported phone conversation with main office: 21-day hold/start window measured from receipt and commencement of application processing; exact cutoff and hold conditions not yet written. Both ordinary pets eligible for screening, not finally approved. Rent reduction declined; $2,275 remains the quoted base. PODS and tenant-funded yard improvement requests forwarded to listing agent; permission pending. Target lease start Dec21 subject to actual processing date and written confirmation; PODS storage arrival expected Dec26, delivery around Jan1 or later. No application submission or secured lease confirmed.\nDec1: Both adult applications submitted Nov30, independently confirmed by screening service. Household application in review as of Nov30 8:01 PM CT. Both ordinary pet screenings submitted, final decisions pending. New leasing-portal messages Nov30 evening and Dec1 7:59 AM CT; content not visible in email, applicant should review promptly. No approval, holding fee or executed lease verified. Exact move-in date, concession in lease, full fees, PODS and tenant-funded yard work permission pending.\nDec 2 verification: Open House Dec1 written application approval confirms 12-month term, Dec14 move-in and $1,000 first-full-month concession at quoted $2,275 base. Required holding fee and admin payment received by payment processor Dec1; management acknowledgement and executed lease not yet verified. Both pet screening submissions received; individual final pet approvals and full move-in statement pending. Chelsea Dec1 conditionally permits changes that do not affect home integrity; specific yard work should be confirmed before proceeding. PODS canceled; truck move instead.",
+      "checksUpdatedOn": "2026-12-03",
+      "contactUpdate": "Dec3: management acknowledged holding payment Dec2; home removed from Rently touring; lease sent Dec2, reminder Dec3, signatures not verified. 48h signature deadline from original receipt, sequential signatures for adult co-tenants. Dec14 move-in, 12-month term, $2,275 rent and $1,000 first-full-month concession confirmed. Posted move-in balance $1,850 ($1,320.97 rent, $500 one-time pet fees, $29.03 prorated pet rent), due by Dec14 using RentMoney voucher, not yet verified paid. Pet charges support both-pet acceptance but named pet addenda not verified. Gas Atmos, water Bethesda Water Supply, electricity retailer service confirmed for Dec14; earlier municipal-water estimate not applicable as quoted. Access instructions on move-in date after prerequisites. Yard as-is; conditional permission for non-integrity-affecting improvements. PODS canceled.",
       "allInEstimate": 2325,
       "allInBasis": "Conditional $2,325 including two ordinary pets; additional mandatory fees and final pet approvals remain unverified.",
       "visitAttemptedOn": "2026-11-23",
@@ -1177,11 +1177,10 @@
       "reviewedOn": "2026-11-25",
       "visitFeedback": "Household toured in person November 25 and liked the home. Dedicated office CONFIRMED; door/enclosure details not separately recorded by firsthand user observation in addition to the 3 bedrooms. Backyard is mostly bare dirt/sparse grass under shade trees, with some small grassy strips and multiple wood fence gates shown in user-provided photos; full fence/gate integrity and drainage not technically verified. Yard improvement is a decision concern. Household rating explicitly revised to 4.9/5 Nov25.",
       "questions": [
-        "Lease generation and fully executed lease with both adult co-tenants.",
-        "Individual final pet approval and pet addenda; full itemized move-in balance and mandatory recurring services.",
-        "Key access and remote move-in requirements; utilities and renters insurance specifications.",
-        "Specific tenant-funded yard work consent and yard-maintenance obligations; owner will not improve yard.",
-        "Early termination and concession repayment terms."
+        "Complete and verify all lease signatures and pet addenda.",
+        "Confirm itemized recurring charges and early termination terms in actual lease.",
+        "Pay posted move-in balance via voucher and submit utility and insurance proof; confirm key access instructions.",
+        "Verify specific yard changes before work."
       ],
       "ratingStatus": "User revised household front-runner rating to 4.9/5 November 25, 2026",
       "ratingSource": "User-directed update, November 25, 2026",
@@ -1256,7 +1255,9 @@
         "petApproval": "pending",
         "hold": "payment processor receipt Dec1; management acknowledgment pending",
         "lease": "awaiting generation/signature; not verified executed",
-        "newPortalMessages": "Approval verified by email; no new lease document found."
+        "newPortalMessages": "Approval verified by email; no new lease document found.",
+        "status": "lease-issued",
+        "detail": "Lease issued Dec2; not verified signed."
       }
     },
     {
@@ -1526,6 +1527,12 @@
     }
   ],
   "updates": [
+    {
+      "date": "Dec 3",
+      "tag": "LEASE ISSUED · TIME SENSITIVE",
+      "title": "Hidden Lake signing request and actual move-in balance",
+      "detail": "Dec3: management acknowledged holding payment Dec2; home removed from Rently touring; lease sent Dec2, reminder Dec3, signatures not verified. 48h signature deadline from original receipt, sequential signatures for adult co-tenants. Dec14 move-in, 12-month term, $2,275 rent and $1,000 first-full-month concession confirmed. Posted move-in balance $1,850 ($1,320.97 rent, $500 one-time pet fees, $29.03 prorated pet rent), due by Dec14 using RentMoney voucher, not yet verified paid. Pet charges support both-pet acceptance but named pet addenda not verified. Gas Atmos, water Bethesda Water Supply, electricity retailer service confirmed for Dec14; earlier municipal-water estimate not applicable as quoted. Access instructions on move-in date after prerequisites. Yard as-is; conditional permission for non-integrity-affecting improvements. PODS canceled."
+    },
     {
       "date": "Dec 2",
       "tag": "APPROVED · HOLDING PAYMENT RECEIVED",
@@ -2345,16 +2352,16 @@
         "page": "https://home.rentprogress.com/ElTPSR"
       },
       "hiddenlake": {
-        "eyebrow": "Approved · holding payment received",
-        "timing": "Written Dec14 move-in and 12-month term confirmed Dec1; lease generation and signature pending.",
-        "status": "Dec 2 verification: Open House Dec1 written application approval confirms 12-month term, Dec14 move-in and $1,000 first-full-month concession at quoted $2,275 base. Required holding fee and admin payment received by payment processor Dec1; management acknowledgement and executed lease not yet verified. Both pet screening submissions received; individual final pet approvals and full move-in statement pending. Chelsea Dec1 conditionally permits changes that do not affect home integrity; specific yard work should be confirmed before proceeding. PODS canceled; truck move instead.",
+        "eyebrow": "Held · lease issued · signatures pending",
+        "timing": "Dec14 confirmed; lease delivered Dec2, 48h signing window, all signatures pending verification.",
+        "status": "Dec3: management acknowledged holding payment Dec2; home removed from Rently touring; lease sent Dec2, reminder Dec3, signatures not verified. 48h signature deadline from original receipt, sequential signatures for adult co-tenants. Dec14 move-in, 12-month term, $2,275 rent and $1,000 first-full-month concession confirmed. Posted move-in balance $1,850 ($1,320.97 rent, $500 one-time pet fees, $29.03 prorated pet rent), due by Dec14 using RentMoney voucher, not yet verified paid. Pet charges support both-pet acceptance but named pet addenda not verified. Gas Atmos, water Bethesda Water Supply, electricity retailer service confirmed for Dec14; earlier municipal-water estimate not applicable as quoted. Access instructions on move-in date after prerequisites. Yard as-is; conditional permission for non-integrity-affecting improvements. PODS canceled.",
         "rooms": "3 bedrooms + dedicated office · 2 bathrooms · ~2,044 sq ft · one story. Office confirmed during Nov25 viewing.",
         "fit": "Household toured and liked Hidden Lake. Separate dedicated office confirmed; both front runners now 4.9/5. Significant shaded bare dirt area in fenced yard will not be improved by landlord. Fence latch/drainage and dog usability remain your decision.",
-        "priceNote": "Dec1 written approval confirms 12-month term, $1,000 first-full-month concession and Dec14 move-in; $2,275 base confirmed in application portal. Conditional $2,325/mo including $25 per ordinary pet if both approved and no other mandatory fees. $2,275 refundable holding fee and $150 nonrefundable admin payment received Dec1; holding fee credited to security deposit under application terms after signing, not to move-in rent/fees. $250 one-time nonrefundable pet fee per approved pet; $25 screening each. Exact prorate, additional charges and pet approval pending.",
-        "upfront": "$2,425 holding/admin payment received Dec1; remaining move-in rent and approved-pet fees pending itemized statement. Holding fee is not applied to prorate or pet fees.",
+        "priceNote": "$1,850 actual move-in balance posted Dec2, $1,320.97 rent + $500 pet fees + $29.03 pet rent. Due Dec14, voucher only before move-in. $2,425 holding/admin received. $2,325 recurring rent/pets supported by quote and ledger; other mandatory charges to verify in lease.",
+        "upfront": "$2,425 holding/admin received; $1,850 actual remaining move-in charges due Dec14, payment not verified.",
         "appliances": "Landlord provides none of refrigerator, washer, dryer. Household already owns washer and dryer; only refrigerator purchase needed ($600–$1,000 planning allowance), plus any delivery/installation.",
-        "pet": "Both ordinary pets eligible per Nov30 office phone conversation and screening submitted; final approval pending.",
-        "unknown": "Lease execution, individual pet approval, full charges, move-in access, utilities/insurance requirements and specific yard work consent.",
+        "pet": "Two-pet charges posted ($500 upfront, $29.03 prorate); verify both animals named in executed pet addendum.",
+        "unknown": "Executed lease, named pet addendum, full recurring charges, water setup, insurance proof, remaining payment and access instructions.",
         "page": "https://www.insidemaps.com/app/walkthrough-tour/?p=m7f8nqzGu6"
       }
     },
